@@ -250,6 +250,30 @@ a.btn{text-decoration:none;display:inline-block}
 .policy-body p:last-child{margin-bottom:0}
 .policy-body a{color:var(--forest);text-underline-offset:3px}
 @media(max-width:600px){.policy-page{padding-top:20px}.policy-nav{gap:7px}.policy-nav a{padding:8px 12px}.policy-body{padding:22px 18px}.policy-status{padding:16px}}
+/* Customer checkout prototype */
+.checkout-page{max-width:1100px;padding-top:28px}
+.checkout-page .section-head h1{font:500 clamp(2.35rem,5vw,3.8rem)/1.15 Georgia,serif;color:var(--forest);margin:0 0 10px}
+.checkout-notice{display:grid;gap:5px;background:#E9EBD9;border:1px solid #D4D7B9;border-radius:16px;padding:16px 20px;color:var(--forest);margin-bottom:24px;font-size:.9rem}
+.checkout-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:0 0 25px;padding:0;gap:9px}
+.checkout-steps li{border-bottom:3px solid var(--line);padding:10px 4px;font-size:.87rem;font-weight:650;color:var(--muted);text-align:center}
+.checkout-steps li[aria-current=step]{border-color:var(--forest);color:var(--forest)}
+.checkout-steps li.done{border-color:#A0AB86;color:var(--forest)}
+.checkout-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:start;gap:22px}
+.checkout-panel{border:1px solid var(--line);background:#FFFCF5;border-radius:22px;padding:clamp(18px,3vw,30px);min-width:0;color:var(--forest)}
+.checkout-panel h2{font:500 1.6rem/1.2 Georgia,serif;margin:0 0 17px}.checkout-panel h2:not(:first-child){margin-top:25px}
+.checkout-panel p{line-height:1.55}.checkout-panel label[for]{font-size:.86rem;display:block;margin-bottom:6px;font-weight:650}
+.checkout-panel select{width:100%;border:1px solid var(--line);border-radius:10px;background:white;padding:11px;color:var(--forest);font:inherit}
+.checkout-panel fieldset{border:0;padding:0;margin:25px 0;min-width:0}.checkout-panel legend{padding:0;font:500 1.45rem Georgia,serif;margin-bottom:12px}
+.checkout-radio{display:flex;align-items:flex-start;gap:10px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;margin:8px 0;cursor:pointer;background:white}.checkout-radio input{margin-top:3px;accent-color:var(--forest);width:18px;height:18px;flex:none}.checkout-radio small{display:block;color:var(--muted);margin-top:4px;line-height:1.45}.checkout-radio:has(input:checked){border-color:#84916B;background:#F0F1E4}
+.checkout-sample{background:#F0F0E4;border-radius:13px;padding:14px 16px;overflow-wrap:anywhere}.checkout-sample p{margin:0 0 10px}.checkout-sample p:last-child{margin-bottom:0}
+.checkout-primary{width:100%;margin-top:12px;cursor:pointer}.checkout-primary:disabled{opacity:.55;cursor:not-allowed}
+.checkout-line{display:flex;align-items:flex-start;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);min-width:0}.checkout-line img{width:70px;height:70px;border-radius:9px;object-fit:contain;background:#E9EBD9;flex:none}.checkout-line .checkout-name{flex:1;min-width:0;overflow-wrap:anywhere}.checkout-line small{display:block;color:var(--muted);margin-top:3px}.checkout-line>strong{white-space:nowrap}
+.checkout-totals{margin:18px 0}.checkout-totals div{display:flex;justify-content:space-between;gap:12px;padding:8px 0}.checkout-totals dd{margin:0;font-weight:650;text-align:right}.checkout-total{font-size:1.1rem;border-top:1px solid var(--line);margin-top:6px;padding-top:14px!important}
+.checkout-note{border-radius:12px;background:#F0E8D8;padding:13px;font-size:.88rem}
+.checkout-success{text-align:center;background:#E9EBD9;border-radius:16px;padding:23px 15px;margin-bottom:18px}.checkout-tick{display:grid;place-items:center;margin:0 auto 10px;background:var(--forest);color:white;border-radius:50%;width:44px;height:44px;font-size:1.5rem}.checkout-success h2{margin:0 0 10px!important}.checkout-success p{margin:0}
+.checkout-shoplink{display:block;text-align:center;margin:18px 0 0}.checkout-panel a{color:var(--forest);text-underline-offset:3px}
+.checkout-page [hidden]{display:none!important}
+@media(max-width:760px){.checkout-layout{grid-template-columns:1fr}.checkout-summary{grid-row:1}.checkout-steps{gap:4px}.checkout-steps li{font-size:.78rem}.checkout-page{padding-top:20px}}
 </style>
 <!-- Embedded fonts are distributed under the SIL Open Font License.
 Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
@@ -1556,9 +1580,59 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <h2>Questions and complaints</h2><p>Please email <a href="mailto:doodle_daze@outlook.com">doodle_daze@outlook.com</a> if you have a question, concern or complaint. We will aim to resolve the matter with you.</p>
 </article>
     <div class="faq-help"><div><h2>Questions about our policies?</h2><p>We're happy to help.</p></div><a class="btn" href="mailto:doodle_daze@outlook.com">Email Doodle Daze</a></div>
-    </section></main>
-<footer class="footer" id="contact"><div class="footer-inner"><div><div style="font:2rem Georgia,serif">Doodle Daze</div><p>Make your world your own.</p><p>Personalised gifts and creative finds.</p><p><a href="#delivery">Delivery information</a> · <a href="#about">About us</a> · <a href="#faq">FAQs</a></p><p><a href="#privacy">Privacy policy</a> · <a href="#returns">Returns &amp; cancellations</a> · <a href="#terms">Terms &amp; conditions</a></p></div><div><b>Get in touch</b><p><a href="mailto:doodle_daze@outlook.com">doodle_daze@outlook.com</a></p><p><a href="https://www.facebook.com/share/19Me5Xozkd/" target="_blank" rel="noopener">Find us on Facebook</a></p><p><a href="https://www.doodle-daze.co.uk">www.doodle-daze.co.uk</a></p></div></div></footer>
-<div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal-card"><div class="modal-head"><div class="cart-heading"><h2 id="cartTitle">Your basket</h2><p id="cartItemSummary" aria-live="polite">0 items</p></div><button type="button" class="close" onclick="closeCart()" aria-label="Close basket">×</button></div><div class="cart-scroll"><div id="cartItems"><p>Loading your basket…</p></div><fieldset id="cartDelivery" hidden><legend>Delivery options</legend><label class="delivery-radio"><input type="radio" id="localDeliveryRadio" name="cartDeliveryMethod" value="local"><span><strong>Local delivery · £1.00</strong><small>Within 5 miles of Hythe, near Southampton</small></span></label><div id="localDeliveryConfirmBox" hidden><label class="local-confirm"><input type="checkbox" id="localConfirm"><span>I believe my delivery address is within 5 miles of Hythe. Eligibility will be confirmed before ordering.</span></label></div><label class="delivery-radio"><input type="radio" id="ukPostageRadio" name="cartDeliveryMethod" value="post"><span><strong>UK postal delivery</strong><small>Price based on parcel size and packed weight</small></span></label><p class="delivery-cart-note" id="basketDispatch"></p><p class="delivery-cart-note"><a id="cartDeliveryLink" href="#delivery">View delivery information</a></p></fieldset></div><div class="cart-bottom"><div id="cartTotal" class="cart-total" hidden></div><div id="deliverySummary" class="delivery-summary" hidden><div><span>Delivery</span><strong id="deliveryCharge">Choose delivery</strong></div><div class="delivery-final"><span>Estimated total</span><strong id="deliveryTotal">Not yet confirmed</strong></div><p class="delivery-cart-note" id="deliveryQuoteNote" aria-live="polite"></p></div><p id="cartActionStatus" role="status"></p><p id="cartStorageStatus" role="status">Checking basket saving…</p><div id="cartCheckout" hidden><button class="btn" type="button" disabled>Checkout coming soon</button><p class="smallprint">Checkout and payment are not available yet. No order or payment is placed.</p></div><button type="button" class="continue-btn" onclick="closeCart()">Continue shopping</button></div></div></div>
+    </section><section class="section checkout-page" id="checkout" hidden aria-labelledby="checkout-heading">
+  <div class="shop-breadcrumb"><a href="#home">Home</a> / Checkout preview</div>
+  <div class="section-head"><h1 id="checkout-heading" tabindex="-1">Your checkout</h1><p>Review your lovely choices and see how ordering will work.</p></div>
+  <div class="checkout-notice"><strong>Demonstration only</strong><span>Try the sample details below. No real orders, accounts, payments or data submissions are created.</span></div>
+  <ol class="checkout-steps" aria-label="Checkout progress"><li aria-current="step">1. Your details</li><li>2. Review</li><li>3. Confirmation</li></ol>
+  <div class="checkout-layout">
+    <div class="checkout-panel">
+      <div id="checkoutDetails">
+        <h2>Choose a test order</h2>
+        <label for="checkoutScenario">Order to preview</label><select id="checkoutScenario"><option value="basket">Your saved basket</option><option value="personal">Example personalised mug</option><option value="ready">Example ready-made item</option><option value="mixed">Example mixed basket</option></select>
+        <p class="smallprint" id="checkoutScenarioNote"></p>
+        <fieldset><legend>How would you like to check out?</legend>
+          <label class="checkout-radio"><input type="radio" name="checkoutAccount" value="guest" checked><span><strong>Continue as a guest</strong><small>Receive an order update and private tracking link.</small></span></label>
+          <label class="checkout-radio"><input type="radio" name="checkoutAccount" value="account"><span><strong>Use a customer account</strong><small>View your order history and proofs in one place.</small></span></label>
+        </fieldset>
+        <h2>Contact and delivery details</h2>
+        <div class="checkout-sample"><p><strong>Demo Customer</strong><br>customer@example.com</p><p><strong>Example delivery address</strong><br>Sample address, Hythe, UK</p><p class="smallprint">Fixed test details only. Real customers will enter their details securely on the future shop.</p></div>
+        <fieldset><legend>Delivery</legend>
+          <label class="checkout-radio"><input type="radio" name="checkoutDelivery" value="local" checked><span><strong>Local delivery · £1.00</strong><small>Within 5 miles of Hythe, near Southampton. Test eligibility only.</small></span></label>
+          <label class="checkout-radio"><input type="radio" name="checkoutDelivery" value="post"><span><strong>UK postage</strong><small>To be quoted by parcel size and weight before payment.</small></span></label>
+        </fieldset>
+        <button class="btn checkout-primary" id="checkoutReviewBtn" type="button">Review demo order</button>
+        <p class="smallprint" id="checkoutEmpty" hidden>Choose an example order, or add a priced personalised mug to your basket.</p>
+      </div>
+      <div id="checkoutReview" hidden>
+        <h2>Review your details</h2><div class="checkout-sample" id="checkoutReviewDetails"></div>
+        <h2>What happens next?</h2><p id="checkoutNextInfo"></p>
+        <p class="smallprint">Read our draft <a href="#terms">terms</a>, <a href="#returns">returns policy</a> and <a href="#privacy">privacy policy</a>. No actual contract is created in this demo.</p>
+        <button class="btn checkout-primary" id="checkoutSubmit" type="button">Continue demonstration</button>
+        <button class="btn secondary checkout-primary" id="checkoutBack" type="button">Back to details</button>
+      </div>
+      <div id="checkoutConfirmation" hidden>
+        <div class="checkout-success"><span class="checkout-tick" aria-hidden="true">✓</span><h2 id="checkoutConfirmationHeading"></h2><p id="checkoutConfirmationText" role="status" aria-live="polite"></p></div>
+        <div id="checkoutProof" class="checkout-sample" hidden><h3>Example final design proof</h3><p>This step represents the final proof Doodle Daze will prepare and send for every personalised order. In a real order production waits for approval and payment.</p><div id="checkoutProofLines"></div><button type="button" class="btn checkout-primary" id="checkoutApprove">Approve example proof</button><button type="button" class="btn secondary checkout-primary" id="checkoutChanges">Request example changes</button><p id="checkoutProofMessage" class="smallprint" role="status"></p></div>
+        <button class="btn checkout-primary" id="checkoutPay" type="button" hidden>Simulate payment confirmation</button>
+        <p class="smallprint" id="checkoutPaymentNote" hidden>This only changes the demonstration status. It does not connect to SumUp or make a charge.</p>
+        <button class="btn secondary checkout-primary" id="checkoutRestart" type="button">Try another checkout</button>
+        <a class="checkout-shoplink" href="#shop">Return to the collections</a>
+      </div>
+    </div>
+    <aside class="checkout-panel checkout-summary" aria-labelledby="checkout-summary-title">
+      <h2 id="checkout-summary-title">Order summary</h2>
+      <div id="checkoutItems"></div>
+      <dl class="checkout-totals"><div><dt>Subtotal</dt><dd id="checkoutSubtotal">£0.00</dd></div><div><dt>Delivery</dt><dd id="checkoutDeliveryPrice">£1.00</dd></div><div class="checkout-total"><dt id="checkoutTotalLabel">Estimated total</dt><dd id="checkoutTotal">£0.00</dd></div></dl>
+      <p class="smallprint" id="checkoutDispatch"></p>
+      <p class="checkout-note" id="checkoutSummaryNote"></p>
+      <p class="smallprint">Demo only. Your existing basket stays unchanged.</p>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="footer" id="contact"><div class="footer-inner"><div><div style="font:2rem Georgia,serif">Doodle Daze</div><p>Make your world your own.</p><p>Personalised gifts and creative finds.</p><p><a href="#delivery">Delivery information</a> · <a href="#about">About us</a> · <a href="#faq">FAQs</a></p><p><a href="#privacy">Privacy policy</a> · <a href="#returns">Returns &amp; cancellations</a> · <a href="#terms">Terms &amp; conditions</a></p><p><a href="#checkout">Checkout preview (demo)</a></p></div><div><b>Get in touch</b><p><a href="mailto:doodle_daze@outlook.com">doodle_daze@outlook.com</a></p><p><a href="https://www.facebook.com/share/19Me5Xozkd/" target="_blank" rel="noopener">Find us on Facebook</a></p><p><a href="https://www.doodle-daze.co.uk">www.doodle-daze.co.uk</a></p></div></div></footer>
+<div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal-card"><div class="modal-head"><div class="cart-heading"><h2 id="cartTitle">Your basket</h2><p id="cartItemSummary" aria-live="polite">0 items</p></div><button type="button" class="close" onclick="closeCart()" aria-label="Close basket">×</button></div><div class="cart-scroll"><div id="cartItems"><p>Loading your basket…</p></div><fieldset id="cartDelivery" hidden><legend>Delivery options</legend><label class="delivery-radio"><input type="radio" id="localDeliveryRadio" name="cartDeliveryMethod" value="local"><span><strong>Local delivery · £1.00</strong><small>Within 5 miles of Hythe, near Southampton</small></span></label><div id="localDeliveryConfirmBox" hidden><label class="local-confirm"><input type="checkbox" id="localConfirm"><span>I believe my delivery address is within 5 miles of Hythe. Eligibility will be confirmed before ordering.</span></label></div><label class="delivery-radio"><input type="radio" id="ukPostageRadio" name="cartDeliveryMethod" value="post"><span><strong>UK postal delivery</strong><small>Price based on parcel size and packed weight</small></span></label><p class="delivery-cart-note" id="basketDispatch"></p><p class="delivery-cart-note"><a id="cartDeliveryLink" href="#delivery">View delivery information</a></p></fieldset></div><div class="cart-bottom"><div id="cartTotal" class="cart-total" hidden></div><div id="deliverySummary" class="delivery-summary" hidden><div><span>Delivery</span><strong id="deliveryCharge">Choose delivery</strong></div><div class="delivery-final"><span>Estimated total</span><strong id="deliveryTotal">Not yet confirmed</strong></div><p class="delivery-cart-note" id="deliveryQuoteNote" aria-live="polite"></p></div><p id="cartActionStatus" role="status"></p><p id="cartStorageStatus" role="status">Checking basket saving…</p><div id="cartCheckout" hidden><button class="btn" type="button" id="cartCheckoutPreview">Try checkout preview</button><p class="smallprint">Demonstration only. No order or payment is placed.</p></div><button type="button" class="continue-btn" onclick="closeCart()">Continue shopping</button></div></div></div>
 <script>
 const $=id=>document.getElementById(id);
 const mug=$('mugCanvas'), design=document.createElement('canvas');
@@ -2502,7 +2576,7 @@ updatePreview();
  const groups=[...document.querySelectorAll('[data-collection]')];
  const catalogue=new Map(groups.map(g=>[g.id,g]));
  const search=byId('productSearch'), filter=byId('collectionFilter');
- const pages={home:byId('homePage'),shop:byId('shop'),studio:byId('studio'),delivery:byId('delivery'),about:byId('about'),faq:byId('faq'),privacy:byId('privacy'),returns:byId('returns'),terms:byId('terms')};
+ const pages={home:byId('homePage'),shop:byId('shop'),studio:byId('studio'),delivery:byId('delivery'),about:byId('about'),faq:byId('faq'),privacy:byId('privacy'),returns:byId('returns'),terms:byId('terms'),checkout:byId('checkout')};
  let active='home', lastShop='shop', pendingSearch=null;
  const baseTitle='Doodle Daze | Make your world your own';
  const nameOf=key=>catalogue.get(key)?.querySelector('h2').textContent || 'Shop';
@@ -2564,7 +2638,7 @@ updatePreview();
    const selected=a.getAttribute('href')==='#'+(shopRoute?'shop':route);
    if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
   });
-  document.title=shopRoute?nameOf(route)+' | Doodle Daze':route==='studio'?'Personalise | Doodle Daze':route==='about'?'About | Doodle Daze':route==='delivery'?'Delivery | Doodle Daze':route==='faq'?'FAQs | Doodle Daze':route==='privacy'?'Privacy & website storage | Doodle Daze':route==='returns'?'Returns & cancellations | Doodle Daze':route==='terms'?'Terms & conditions | Doodle Daze':baseTitle;
+  document.title=shopRoute?nameOf(route)+' | Doodle Daze':route==='studio'?'Personalise | Doodle Daze':route==='about'?'About | Doodle Daze':route==='delivery'?'Delivery | Doodle Daze':route==='faq'?'FAQs | Doodle Daze':route==='privacy'?'Privacy & website storage | Doodle Daze':route==='returns'?'Returns & cancellations | Doodle Daze':route==='terms'?'Terms & conditions | Doodle Daze':route==='checkout'?'Checkout preview | Doodle Daze':baseTitle;
   if(route==='studio'&&typeof render==='function')render();
   else if(typeof dogFrame!=='undefined'&&dogFrame!==null){cancelAnimationFrame(dogFrame);dogFrame=null;}
   if(scroll){if(route==='contact')byId('contact').scrollIntoView();else window.scrollTo(0,0);}
@@ -2576,4 +2650,81 @@ updatePreview();
  filter.addEventListener('change',()=>{pendingSearch=search.value;location.hash=filter.value;});
  populateImages();renderRoute(false);
 })();
+</script><script>
+(function(){
+ const by=id=>document.getElementById(id);
+ const stepNodes=[...document.querySelectorAll('.checkout-steps li')];
+ let stage=0, approved=false, completed=false;
+ const samplePersonal={name:'Example personalised classic mug',price:599,qty:1,personal:true,detail:'11oz · White · “Made with love”'};
+ const sampleReady={name:'Example ready-made item',price:600,qty:1,personal:false,detail:'Illustrative product and price only'};
+ const scenario=()=>by('checkoutScenario').value;
+ const delivery=()=>document.querySelector('input[name="checkoutDelivery"]:checked').value;
+ const account=()=>document.querySelector('input[name="checkoutAccount"]:checked').value;
+ function lines(){
+  if(scenario()==='personal')return [samplePersonal];
+  if(scenario()==='ready')return [sampleReady];
+  if(scenario()==='mixed')return [sampleReady,samplePersonal];
+  return cart.map(i=>({name:i.name,price:i.price,qty:i.qty,personal:true,preview:i.preview,detail:'11oz · '+i.handle+(i.text?' · '+i.text:'')}));
+ }
+ function totals(){let items=lines();return {items,sub:items.reduce((v,i)=>v+i.price*i.qty,0),personal:items.some(i=>i.personal),post:delivery()==='post'};}
+ function node(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;}
+ function lineUI(i){
+  const el=node('div',null,'checkout-line');
+  if(i.preview){const img=node('img');img.src=i.preview;img.alt='Saved local product preview';el.append(img);}
+  const det=node('div',null,'checkout-name');det.append(node('strong',i.name),node('small',i.detail),node('small','Quantity: '+i.qty));el.append(det,node('strong',money(i.price*i.qty)));return el;
+ }
+ function render(){
+  const t=totals();by('checkoutItems').replaceChildren(...t.items.map(lineUI));if(!t.items.length)by('checkoutItems').append(node('p','Your basket is empty.'));
+  by('checkoutSubtotal').textContent=money(t.sub);
+  by('checkoutDeliveryPrice').textContent=t.items.length?(t.post?'To be quoted':'£1.00'):'—';
+  by('checkoutTotal').textContent=!t.items.length?'—':t.post?'Awaiting postage quote':money(t.sub+100);
+  by('checkoutDispatch').textContent=t.items.length?(t.personal?'Personalised order: estimated dispatch 3–7 working days after approval/payment.':'Ready-made order: estimated dispatch 1–3 working days.'):'';
+  by('checkoutSummaryNote').textContent=!t.items.length?'Select a sample order to try checkout.':t.personal?'Final design approval is required before payment.':t.post?'Postage must be quoted before payment.':'Ready-made orders can proceed directly to payment once delivery is confirmed.';
+  by('checkoutScenarioNote').textContent=scenario()==='basket'?'Uses your saved basket on this device only.':scenario()==='personal'?'The mug price is your agreed catalogue price.': 'The £6.00 ready-made item is a demonstration price only, not a catalogue price.';
+  by('checkoutReviewBtn').disabled=!t.items.length;by('checkoutEmpty').hidden=!!t.items.length;
+ }
+ function setStage(n){stage=n;['checkoutDetails','checkoutReview','checkoutConfirmation'].forEach((k,i)=>by(k).hidden=i!==n);stepNodes.forEach((e,i)=>{e.classList.toggle('done',i<n);if(i===n)e.setAttribute('aria-current','step');else e.removeAttribute('aria-current');});if(n===0)render();}
+ function reset(useBasket=false){
+  approved=false;completed=false;by('checkoutProof').hidden=true;by('checkoutPay').hidden=true;by('checkoutPaymentNote').hidden=true;by('checkoutProofMessage').textContent='';by('checkoutApprove').disabled=false;by('checkoutChanges').disabled=false;
+  by('checkoutScenario').value=useBasket&&cart.length?'basket':cart.length?'basket':'personal';
+  document.querySelector('input[name="checkoutAccount"][value="guest"]').checked=true;
+  document.querySelector('input[name="checkoutDelivery"][value="'+(useBasket&&deliveryMethod==='post'?'post':'local')+'"]').checked=true;
+  setStage(0);
+ }
+ function review(){
+  const t=totals();if(!t.items.length)return;
+  by('checkoutReviewDetails').replaceChildren(node('p','Demo Customer · customer@example.com'),node('p','Sample address, Hythe, UK'),node('p',account()==='guest'?'Guest checkout':'Example account checkout'),node('p',t.post?'UK postage — quote required':'Local delivery — £1.00 (test eligibility only)'));
+  by('checkoutNextInfo').textContent=t.personal?'Your order request will be reviewed, and a final proof prepared for every personalised item. Only after you approve the proof and the total is confirmed will payment be requested.':t.post?'Your postage cost will be confirmed before payment.':'In the live shop you would proceed to secure SumUp payment after checking your order.';
+  by('checkoutSubmit').textContent=t.personal?'Simulate order request':t.post?'Simulate postage quote request':'Continue to demo payment';
+  setStage(1);
+ }
+ function confirmation(){
+  const t=totals();if(!t.items.length)return;setStage(2);
+  by('checkoutProof').hidden=!t.personal;by('checkoutProofLines').replaceChildren(...t.items.filter(i=>i.personal).map(lineUI));
+  by('checkoutConfirmationHeading').textContent=t.personal?'Example order received':t.post?'Example quote requested':'Ready for demo payment';
+  by('checkoutConfirmationText').textContent=t.personal?'Next: Doodle Daze prepares your final proof. No real order or email has been sent.':t.post?'UK postage is awaiting a quote. No payment is available in this demonstration.':'The example order is ready for simulated payment. No real payment has been started.';
+  by('checkoutPay').hidden=t.personal||t.post;by('checkoutPaymentNote').hidden=t.personal||t.post;
+ }
+ by('checkoutScenario').onchange=render;document.querySelectorAll('input[name="checkoutDelivery"]').forEach(x=>x.onchange=render);
+ by('checkoutReviewBtn').onclick=review;by('checkoutBack').onclick=()=>setStage(0);by('checkoutSubmit').onclick=confirmation;
+ by('checkoutChanges').onclick=()=>{by('checkoutProofMessage').textContent='Example changes requested. Doodle Daze would prepare a revised proof; you can approve the example again when ready.';};
+ by('checkoutApprove').onclick=()=>{
+  if(stage!==2||approved)return;approved=true;by('checkoutApprove').disabled=true;by('checkoutChanges').disabled=true;by('checkoutProofMessage').textContent='Example proof approved. No real artwork has been submitted.';
+  by('checkoutConfirmationHeading').textContent=totals().post?'Proof approved – awaiting postage quote':'Example proof approved';
+  by('checkoutConfirmationText').textContent=totals().post?'The total must be confirmed before requesting payment.':'The example can now proceed to simulated payment.';
+  by('checkoutPay').hidden=totals().post;by('checkoutPaymentNote').hidden=totals().post;
+ };
+ by('checkoutPay').onclick=()=>{
+  const t=totals();if(stage!==2||completed||t.post||(t.personal&&!approved)||!t.items.length)return;
+  completed=true;by('checkoutPay').hidden=true;by('checkoutPaymentNote').hidden=true;by('checkoutConfirmationHeading').textContent='Example payment confirmed';by('checkoutConfirmationText').textContent=t.personal?'Next status: In production. This is a demo only; no payment, order or email was created.':'Next status: Preparing your ready-made order. This is a demo only; no payment, order or email was created.';
+ };
+ by('checkoutRestart').onclick=()=>reset();
+ window.prepareCheckoutPreview=()=>reset(true);
+ by('cartCheckoutPreview').onclick=()=>{closeCart(false);reset(true);location.hash='checkout';by('checkout-heading').focus();};
+ window.addEventListener('hashchange',()=>{if(location.hash==='#checkout')reset(true);});
+ if(location.hash==='#checkout')reset(true);
+ render();
+ basketReadyPromise.then(()=>{if(stage===0&&location.hash==='#checkout'){if(cart.length&&scenario()==='personal')by('checkoutScenario').value='basket';render();}});
+})();
+
 </script></body></html>
