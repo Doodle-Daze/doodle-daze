@@ -50,6 +50,10 @@ section[id],footer[id]{scroll-margin-top:130px}.font-sample{font-size:1.5rem;lin
 .collection-nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:22px}.collection-nav a{color:var(--forest);background:#FFFCF5;border:1px solid var(--line);text-decoration:none;padding:10px 18px;border-radius:999px;font-weight:650}.collection-title{max-width:940px;margin:24px auto 15px;font:500 1.75rem Georgia,serif;color:var(--forest);scroll-margin-top:134px}.collection-intro{max-width:940px;margin:0 auto 18px;color:var(--muted)}.garment-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.product-info h4{font:500 1.35rem Georgia,serif;color:var(--forest);margin:8px 0}.garment-grid .product-info{padding:17px}.coming-price{font-size:.86rem;font-weight:700;color:var(--muted)}.garment-grid .product-bottom .btn{padding:10px 14px}.variant-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.garment-swatches{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.garment-swatches button{width:30px;height:30px;border-radius:50%;border:1px solid #14281544;background:var(--choice)}.garment-swatches button[aria-pressed=true]{outline:2px solid var(--forest);outline-offset:2px}.side-tabs{display:flex;gap:8px;margin:0 0 12px}.side-tabs .mini{flex:1}.side-tabs .mini[aria-pressed=true]{background:var(--forest);color:white;border-color:var(--forest)}.side-tabs[hidden],#garmentOptions[hidden],#quantityField[hidden],#modeTurn[hidden],#artworkName[hidden],#rotationControls[hidden]{display:none}.order-actions .btn:disabled{opacity:.55;cursor:not-allowed}.collection-nav a:hover{background:var(--sage2)}
 @media(max-width:850px){.garment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.garment-grid{grid-template-columns:1fr}.variant-fields{grid-template-columns:1fr}}
 
+
+.home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-grid .product-info h4{font-size:1.5rem}.home-grid .product-bottom .btn{padding:10px 16px}#homeOptions[hidden],#homeOptions [hidden],#personalFields[hidden],#designEditor[hidden]{display:none}#unitPrice{white-space:normal}#homeSideNote{margin:4px 0 12px;color:var(--muted)}
+@media(max-width:600px){.home-grid{grid-template-columns:1fr}}
+
 </style>
 <!-- Embedded fonts are distributed under the SIL Open Font License.
 Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
@@ -1206,27 +1210,32 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="hero-art"><img class="hero-logo" src="doodle-daze-logo.png" alt="Doodle Daze – make your world your own, with sage watercolour and golden fairy lights" width="1536" height="1022"><div class="hero-note"><div class="heart">♡</div><h2>A little something made just for you</h2><p>Personalised with care, creativity and a touch of Doodle Daze magic.</p></div></div>
 </section>
 <section class="section" id="shop"><div class="section-head"><div class="eyebrow">The Doodle Daze collection</div><h2>Shop our creations</h2><p>Thoughtful gifts, personalised with your words and artwork.</p></div>
-<nav class="collection-nav" aria-label="Shop collections"><a href="#mugs">Mugs</a><a href="#clothing">Clothing &amp; baby</a></nav><h3 class="collection-title" id="mugs">Mugs</h3>
+<nav class="collection-nav" aria-label="Shop collections"><a href="#mugs">Mugs</a><a href="#clothing">Clothing &amp; baby</a><a href="#homeware">Homeware</a></nav><h3 class="collection-title" id="mugs">Mugs</h3>
 <div class="product-grid">
 <article class="product-card"><canvas class="product-mockup" id="classicCard" width="720" height="480" aria-label="Illustrative white ceramic mug"></canvas><div class="product-info"><span class="product-meta">11oz ceramic mug</span><h3>Personalised Classic Mug</h3><p>A timeless white mug, made personal with your name, message or favourite image.</p><div class="product-bottom"><strong class="product-price">£5.99</strong><button type="button" class="btn" id="customiseClassic">Personalise mug</button></div></div></article>
 <article class="product-card"><canvas class="product-mockup" id="colourCard" width="720" height="480" aria-label="Illustrative mug with a coloured handle and matching interior"></canvas><div class="product-info"><span class="product-meta">11oz ceramic mug · 8 colours</span><h3>Personalised Colour Pop Mug</h3><p>A white mug with a coloured handle and matching interior. Choose your favourite colour.</p><div class="handle-swatches" role="group" aria-label="Choose a handle colour"><button type="button" class="handle-swatch" style="--choice:#232323" data-handle="Black" aria-label="Black mug" title="Black" aria-pressed="true"></button><button type="button" class="handle-swatch" style="--choice:#F2C842" data-handle="Yellow" aria-label="Yellow mug" title="Yellow" aria-pressed="false"></button><button type="button" class="handle-swatch" style="--choice:#EE9BB8" data-handle="Pink" aria-label="Pink mug" title="Pink" aria-pressed="false"></button><button type="button" class="handle-swatch" style="--choice:#379455" data-handle="Green" aria-label="Green mug" title="Green" aria-pressed="false"></button><button type="button" class="handle-swatch" style="--choice:#C62C36" data-handle="Red" aria-label="Red mug" title="Red" aria-pressed="false"></button><button type="button" class="handle-swatch" style="--choice:#86C7E9" data-handle="Light blue" aria-label="Light blue mug" title="Light blue" aria-pressed="false"></button><button type="button" class="handle-swatch" style="--choice:#254781" data-handle="Dark blue" aria-label="Dark blue mug" title="Dark blue" aria-pressed="false"></button><button type="button" class="handle-swatch" style="--choice:#EB863C" data-handle="Orange" aria-label="Orange mug" title="Orange" aria-pressed="false"></button></div><div class="hint" id="cardColourName">Black</div><div class="product-bottom"><strong class="product-price">£7.99</strong><button type="button" class="btn" id="customiseColour">Personalise mug</button></div></div></article>
-</div><h3 class="collection-title" id="clothing">Clothing &amp; baby</h3><p class="collection-intro">Explore the new collection and personalise the front and back. Prices will be confirmed before ordering opens.</p><div class="product-grid garment-grid"><article class="product-card"><canvas class="product-mockup" id="card-adult" width="720" height="480" aria-label="Illustrative Personalised Adult T-shirt mock-up"></canvas><div class="product-info"><span class="product-meta">S–3XL · 6 colours</span><h4>Personalised Adult T-shirt</h4><p>A classic T-shirt with your own words or artwork.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="adult">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-child" width="720" height="480" aria-label="Illustrative Personalised Children’s T-shirt mock-up"></canvas><div class="product-info"><span class="product-meta">1–10 years · 6 colours</span><h4>Personalised Children’s T-shirt</h4><p>A special design for little personalities.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="child">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-vest" width="720" height="480" aria-label="Illustrative Personalised Baby Bodysuit / Vest mock-up"></canvas><div class="product-info"><span class="product-meta">Newborn–24 months · 6 colours</span><h4>Personalised Baby Bodysuit / Vest</h4><p>A sweet personalised bodysuit for little ones.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="vest">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-sleep" width="720" height="480" aria-label="Illustrative Personalised Baby Sleepsuit mock-up"></canvas><div class="product-info"><span class="product-meta">Newborn–24 months · 6 colours</span><h4>Personalised Baby Sleepsuit</h4><p>A cosy sleepsuit with a personal touch.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="sleep">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-babytee" width="720" height="480" aria-label="Illustrative Personalised Baby T-shirt mock-up"></canvas><div class="product-info"><span class="product-meta">Newborn–24 months · 6 colours</span><h4>Personalised Baby T-shirt</h4><p>A little T-shirt made just for them.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="babytee">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-bib" width="720" height="480" aria-label="Illustrative Personalised Baby Bib mock-up"></canvas><div class="product-info"><span class="product-meta">Newborn–24 months · 6 colours</span><h4>Personalised Baby Bib</h4><p>A personalised bib for everyday moments.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="bib">Personalise</button></div></div></article></div><p class="smallprint shop-note">Illustrative product mock-ups; actual shades, garment cut and print areas may vary. More collections will be added soon.</p></section>
+</div><h3 class="collection-title" id="clothing">Clothing &amp; baby</h3><p class="collection-intro">Explore the new collection and personalise the front and back. Prices will be confirmed before ordering opens.</p><div class="product-grid garment-grid"><article class="product-card"><canvas class="product-mockup" id="card-adult" width="720" height="480" aria-label="Illustrative Personalised Adult T-shirt mock-up"></canvas><div class="product-info"><span class="product-meta">S–3XL · 6 colours</span><h4>Personalised Adult T-shirt</h4><p>A classic T-shirt with your own words or artwork.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="adult">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-child" width="720" height="480" aria-label="Illustrative Personalised Children’s T-shirt mock-up"></canvas><div class="product-info"><span class="product-meta">1–10 years · 6 colours</span><h4>Personalised Children’s T-shirt</h4><p>A special design for little personalities.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="child">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-vest" width="720" height="480" aria-label="Illustrative Personalised Baby Bodysuit / Vest mock-up"></canvas><div class="product-info"><span class="product-meta">Newborn–24 months · 6 colours</span><h4>Personalised Baby Bodysuit / Vest</h4><p>A sweet personalised bodysuit for little ones.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="vest">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-sleep" width="720" height="480" aria-label="Illustrative Personalised Baby Sleepsuit mock-up"></canvas><div class="product-info"><span class="product-meta">Newborn–24 months · 6 colours</span><h4>Personalised Baby Sleepsuit</h4><p>A cosy sleepsuit with a personal touch.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="sleep">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-babytee" width="720" height="480" aria-label="Illustrative Personalised Baby T-shirt mock-up"></canvas><div class="product-info"><span class="product-meta">Newborn–24 months · 6 colours</span><h4>Personalised Baby T-shirt</h4><p>A little T-shirt made just for them.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="babytee">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-bib" width="720" height="480" aria-label="Illustrative Personalised Baby Bib mock-up"></canvas><div class="product-info"><span class="product-meta">Newborn–24 months · 6 colours</span><h4>Personalised Baby Bib</h4><p>A personalised bib for everyday moments.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn garment-customise" type="button" data-product="bib">Personalise</button></div></div></article></div><h3 class="collection-title" id="homeware">Cushions &amp; homeware</h3><p class="collection-intro">Make your home your own, with thoughtful personalised touches.</p><div class="product-grid home-grid"><article class="product-card"><canvas class="product-mockup" id="card-cushion" width="720" height="480" aria-label="Illustrative Personalised Cotton Cushion Cover mock-up"></canvas><div class="product-info"><span class="product-meta">45 × 45 cm · Zip fastening</span><h4>Personalised Cotton Cushion Cover</h4><p>Cotton cover only. Choose your colour and personalise the front and back.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn home-customise" type="button" data-home-product="cushion">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-coaster" width="720" height="480" aria-label="Illustrative Personalised Coasters mock-up"></canvas><div class="product-info"><span class="product-meta">Round or square · 3 materials</span><h4>Personalised Coasters</h4><p>Choose wood, ceramic or slate, individually or in sets.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn home-customise" type="button" data-home-product="coaster">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-magnet" width="720" height="480" aria-label="Illustrative Personalised Fridge Magnet mock-up"></canvas><div class="product-info"><span class="product-meta">5.5 × 7.5 cm</span><h4>Personalised Fridge Magnet</h4><p>Turn a favourite photograph, name or message into a little keepsake.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn home-customise" type="button" data-home-product="magnet">Personalise</button></div></div></article><article class="product-card"><canvas class="product-mockup" id="card-candle" width="720" height="480" aria-label="Illustrative Scented Candles mock-up"></canvas><div class="product-info"><span class="product-meta">7 fragrances</span><h4>Scented Candles</h4><p>Choose a ready-made scented candle or personalise its label.</p><div class="product-bottom"><span class="coming-price">Price coming soon</span><button class="btn home-customise" type="button" data-home-product="candle">Explore candles</button></div></div></article></div><p class="smallprint shop-note">Illustrative product mock-ups; actual colours, materials, shapes and print areas may vary. More collections will be added soon.</p></section>
 <section class="section" id="studio"><div class="section-head"><div class="eyebrow">Create something personal</div><h2>Your idea, brought to life</h2><p>Choose a product and create a design that is uniquely yours.</p></div>
 <div class="studio">
 <div class="panel"><h3>Personalisation details</h3>
-<div class="field"><label for="itemName">Choose your product</label><select id="itemName"><optgroup label="Mugs"><option value="classic">Classic Mug — £5.99</option><option value="colour">Colour Pop Mug — £7.99</option></optgroup><optgroup label="Clothing and baby"><option value="adult">Personalised Adult T-shirt — price coming soon</option><option value="child">Personalised Children’s T-shirt — price coming soon</option><option value="vest">Personalised Baby Bodysuit / Vest — price coming soon</option><option value="sleep">Personalised Baby Sleepsuit — price coming soon</option><option value="babytee">Personalised Baby T-shirt — price coming soon</option><option value="bib">Personalised Baby Bib — price coming soon</option></optgroup></select><div class="hint" id="productHint">Both mugs are 11oz.</div></div><div class="field" id="handleField" hidden><label for="handleChoice">Handle and interior colour</label><select id="handleChoice"><option value="Black">Black</option><option value="Yellow">Yellow</option><option value="Pink">Pink</option><option value="Green">Green</option><option value="Red">Red</option><option value="Light blue">Light blue</option><option value="Dark blue">Dark blue</option><option value="Orange">Orange</option></select></div>
+<div class="field"><label for="itemName">Choose your product</label><select id="itemName"><optgroup label="Mugs"><option value="classic">Classic Mug — £5.99</option><option value="colour">Colour Pop Mug — £7.99</option></optgroup><optgroup label="Clothing and baby"><option value="adult">Personalised Adult T-shirt — price coming soon</option><option value="child">Personalised Children’s T-shirt — price coming soon</option><option value="vest">Personalised Baby Bodysuit / Vest — price coming soon</option><option value="sleep">Personalised Baby Sleepsuit — price coming soon</option><option value="babytee">Personalised Baby T-shirt — price coming soon</option><option value="bib">Personalised Baby Bib — price coming soon</option></optgroup><optgroup label="Homeware"><option value="cushion">Personalised Cotton Cushion Cover — price coming soon</option><option value="coaster">Personalised Coasters — price coming soon</option><option value="magnet">Personalised Fridge Magnet — price coming soon</option><option value="candle">Scented Candles — price coming soon</option></optgroup></select><div class="hint" id="productHint">Both mugs are 11oz.</div></div><div class="field" id="handleField" hidden><label for="handleChoice">Handle and interior colour</label><select id="handleChoice"><option value="Black">Black</option><option value="Yellow">Yellow</option><option value="Pink">Pink</option><option value="Green">Green</option><option value="Red">Red</option><option value="Light blue">Light blue</option><option value="Dark blue">Dark blue</option><option value="Orange">Orange</option></select></div>
 <div class="field" id="garmentOptions" hidden><div class="variant-fields"><div><label for="garmentSize">Size</label><select id="garmentSize"></select></div><div><label for="garmentColour">Garment colour</label><select id="garmentColour"><option value="White">White</option><option value="Light blue">Light blue</option><option value="Sage green">Sage green</option><option value="Pink">Pink</option><option value="Cream">Cream</option><option value="Lilac">Lilac</option></select></div></div><div class="garment-swatches" role="group" aria-label="Clothing colour options" id="garmentSwatches"></div><p class="smallprint" id="editingSide">Editing the front</p></div>
-<div class="field"><label for="personalText">Name or message</label><input id="personalText" maxlength="180" placeholder="Type your wording here" oninput="updatePreview()"></div>
+<div id="homeOptions" hidden>
+<div class="field" id="cushionOptions" hidden><label for="cushionColour">Cushion cover colour</label><select id="cushionColour"><option value="White">White</option><option value="Pink">Pink</option><option value="Light blue">Light blue</option><option value="Grey">Grey</option><option value="Black">Black</option><option value="Cream">Cream</option></select><div id="cushionSwatches" class="garment-swatches" role="group" aria-label="Cushion cover colours"></div><p class="hint">45 × 45 cm · Cotton zip cover only, no insert included.</p></div>
+<div class="field" id="coasterOptions" hidden><div class="variant-fields"><div><label for="coasterShape">Shape</label><select id="coasterShape"><option value="Round">Round</option><option value="Square">Square</option></select></div><div><label for="coasterMaterial">Material</label><select id="coasterMaterial"><option value="Wood">Wood</option><option value="Ceramic">Ceramic</option><option value="Slate">Slate</option></select></div></div><div class="field"><label for="coasterPack">Purchase option</label><select id="coasterPack"><option value="Individual">Individual</option><option value="Set">Set</option></select><div class="hint" id="coasterPackHint">Set quantity and prices will be confirmed before orders open.</div></div></div>
+<div class="field" id="magnetOptions" hidden><p class="hint">5.5 × 7.5 cm · Rectangular fridge magnet.</p></div>
+<div class="field" id="candleOptions" hidden><label for="candleScent">Fragrance</label><select id="candleScent"><option value="Vanilla">Vanilla</option><option value="Lavender">Lavender</option><option value="Fresh linen">Fresh linen</option><option value="Coconut and vanilla">Coconut and vanilla</option><option value="Christmas spice">Christmas spice</option><option value="Cherry blossom">Cherry blossom</option><option value="Cinnamon and orange">Cinnamon and orange</option></select><div class="field"><label for="candleKind">Candle option</label><select id="candleKind"><option value="Ready-made">Ready-made</option><option value="Personalised label">Personalised label</option></select></div><p class="hint">Jar and label mock-up only. Final packaging and label dimensions will be confirmed later.</p></div><p class="smallprint" id="homeSideNote" hidden>Editing the front</p></div>
+<div id="personalFields"><div class="field"><label for="personalText">Name or message</label><input id="personalText" maxlength="180" placeholder="Type your wording here" oninput="updatePreview()"></div>
 <div class="field"><label for="fontChoice">Lettering style</label><select id="fontChoice"><option value="DD0">Classic serif · Playfair Display</option><option value="DD1">Clean &amp; simple · DM Sans</option><option value="DD2">Handwritten · Caveat</option><option value="DD3">Elegant italic · Cormorant Garamond</option><option value="DD4">Bold &amp; playful · Fraunces</option><option value="DD5">Soft &amp; rounded · Nunito</option><option value="DD6">Modern capitals · Bebas Neue</option><option value="DD7">Vintage serif · Lora</option><option value="DD8">Minimalist · Raleway</option><option value="DD9">Friendly geometric · Poppins</option><option value="DD10">Fashion lettering · Bodoni Moda</option><option value="DD11">Typewriter · DM Mono</option></select><div class="font-sample" id="fontSample">Your beautiful words</div></div>
 <div class="field"><label for="textColour">Text colour</label><div class="colour-controls"><select id="textColour"><option value="#526348">Sage green</option><option value="#142815">Deep green</option><option value="#929B73">Olive</option><option value="#79B9A4">Mint</option><option value="#167A78">Teal</option><option value="#087A50">Emerald</option><option value="#141414">Black</option><option value="#333333">Charcoal</option><option value="#FFFFFF">White</option><option value="#FFF2D5">Cream</option><option value="#B18A42">Gold</option><option value="#B87333">Copper</option><option value="#714D36">Chocolate</option><option value="#C4A47C">Sand</option><option value="#9B6C75">Dusky rose</option><option value="#E4A2B5">Blush pink</option><option value="#D83384">Hot pink</option><option value="#C92D39">Red</option><option value="#792C49">Burgundy</option><option value="#E76B62">Coral</option><option value="#F3A67F">Peach</option><option value="#DE742D">Orange</option><option value="#D9AD23">Yellow</option><option value="#AA8BC8">Lilac</option><option value="#7445A5">Purple</option><option value="#243B72">Navy</option><option value="#74ADD8">Sky blue</option><option value="#2155C5">Royal blue</option><option value="custom">Custom colour</option></select><input id="customColour" type="color" value="#526348" aria-label="Choose any custom text colour" title="Choose any custom text colour"></div><div class="swatch-grid" role="group" aria-label="Text colour swatches"><button type="button" class="swatch" style="background:#526348" title="Sage green" aria-label="Sage green" aria-pressed="false" data-color="#526348"></button><button type="button" class="swatch" style="background:#142815" title="Deep green" aria-label="Deep green" aria-pressed="false" data-color="#142815"></button><button type="button" class="swatch" style="background:#929B73" title="Olive" aria-label="Olive" aria-pressed="false" data-color="#929B73"></button><button type="button" class="swatch" style="background:#79B9A4" title="Mint" aria-label="Mint" aria-pressed="false" data-color="#79B9A4"></button><button type="button" class="swatch" style="background:#167A78" title="Teal" aria-label="Teal" aria-pressed="false" data-color="#167A78"></button><button type="button" class="swatch" style="background:#087A50" title="Emerald" aria-label="Emerald" aria-pressed="false" data-color="#087A50"></button><button type="button" class="swatch" style="background:#141414" title="Black" aria-label="Black" aria-pressed="false" data-color="#141414"></button><button type="button" class="swatch" style="background:#333333" title="Charcoal" aria-label="Charcoal" aria-pressed="false" data-color="#333333"></button><button type="button" class="swatch" style="background:#FFFFFF" title="White" aria-label="White" aria-pressed="false" data-color="#FFFFFF"></button><button type="button" class="swatch" style="background:#FFF2D5" title="Cream" aria-label="Cream" aria-pressed="false" data-color="#FFF2D5"></button><button type="button" class="swatch" style="background:#B18A42" title="Gold" aria-label="Gold" aria-pressed="false" data-color="#B18A42"></button><button type="button" class="swatch" style="background:#B87333" title="Copper" aria-label="Copper" aria-pressed="false" data-color="#B87333"></button><button type="button" class="swatch" style="background:#714D36" title="Chocolate" aria-label="Chocolate" aria-pressed="false" data-color="#714D36"></button><button type="button" class="swatch" style="background:#C4A47C" title="Sand" aria-label="Sand" aria-pressed="false" data-color="#C4A47C"></button><button type="button" class="swatch" style="background:#9B6C75" title="Dusky rose" aria-label="Dusky rose" aria-pressed="false" data-color="#9B6C75"></button><button type="button" class="swatch" style="background:#E4A2B5" title="Blush pink" aria-label="Blush pink" aria-pressed="false" data-color="#E4A2B5"></button><button type="button" class="swatch" style="background:#D83384" title="Hot pink" aria-label="Hot pink" aria-pressed="false" data-color="#D83384"></button><button type="button" class="swatch" style="background:#C92D39" title="Red" aria-label="Red" aria-pressed="false" data-color="#C92D39"></button><button type="button" class="swatch" style="background:#792C49" title="Burgundy" aria-label="Burgundy" aria-pressed="false" data-color="#792C49"></button><button type="button" class="swatch" style="background:#E76B62" title="Coral" aria-label="Coral" aria-pressed="false" data-color="#E76B62"></button><button type="button" class="swatch" style="background:#F3A67F" title="Peach" aria-label="Peach" aria-pressed="false" data-color="#F3A67F"></button><button type="button" class="swatch" style="background:#DE742D" title="Orange" aria-label="Orange" aria-pressed="false" data-color="#DE742D"></button><button type="button" class="swatch" style="background:#D9AD23" title="Yellow" aria-label="Yellow" aria-pressed="false" data-color="#D9AD23"></button><button type="button" class="swatch" style="background:#AA8BC8" title="Lilac" aria-label="Lilac" aria-pressed="false" data-color="#AA8BC8"></button><button type="button" class="swatch" style="background:#7445A5" title="Purple" aria-label="Purple" aria-pressed="false" data-color="#7445A5"></button><button type="button" class="swatch" style="background:#243B72" title="Navy" aria-label="Navy" aria-pressed="false" data-color="#243B72"></button><button type="button" class="swatch" style="background:#74ADD8" title="Sky blue" aria-label="Sky blue" aria-pressed="false" data-color="#74ADD8"></button><button type="button" class="swatch" style="background:#2155C5" title="Royal blue" aria-label="Royal blue" aria-pressed="false" data-color="#2155C5"></button></div><div class="hint" id="colourHint">Choose a swatch or use the colour picker for any shade.</div></div>
 <div class="field"><label for="artUpload">Upload your own image or design</label><div class="upload"><input id="artUpload" type="file" accept="image/*" onchange="loadDesign(event)"><div class="hint">JPG, PNG or WebP image files. Please only upload artwork or photos you have permission to use.</div><p class="hint" id="artworkName" hidden></p><button class="mini remove-art" id="removeArtwork" type="button" hidden>Remove uploaded image</button></div></div>
 <div class="field"><label for="instructions">Extra instructions</label><textarea id="instructions" maxlength="1000" placeholder="Tell us about placement, colours, sizing or anything else you'd like us to know."></textarea></div>
-<p class="smallprint">This is an illustrative preview, not a guaranteed print proof. Final placement, colours and sizing depend on the chosen product and production method. We'll confirm details with you if needed.</p>
+</div><p class="smallprint">This is an illustrative preview, not a guaranteed print proof. Final placement, colours and sizing depend on the chosen product and production method. We'll confirm details with you if needed.</p>
 </div>
 <div class="panel"><h3>Your live preview</h3>
 
 <div class="side-tabs" id="sideTabs" role="group" aria-label="Garment side" hidden><button type="button" class="mini" id="frontSide" aria-pressed="true">Front</button><button type="button" class="mini" id="backSide" aria-pressed="false">Back</button></div><div class="preview-stage"><canvas id="mugCanvas" width="720" height="480" aria-label="Interactive rotating mug preview"></canvas></div>
-<div class="design-editor">
+<div class="design-editor" id="designEditor">
 <div class="edit-heading"><h4>Make it your own</h4><button class="mini" type="button" id="resetPlacement">Reset placement</button></div>
 <div class="edit-mode" role="group" aria-label="Drag on preview to"><button class="mini" type="button" id="modeTurn" aria-pressed="true">Turn mug</button><button class="mini" type="button" id="modeText" aria-pressed="false">Move text</button><button class="mini" type="button" id="modeImage" aria-pressed="false" disabled>Move image</button></div>
 <p class="hint editor-hint" id="modeHint" aria-live="polite">Drag the mug to turn it, or select Move text or Move image to adjust your design.</p>
@@ -1279,7 +1288,7 @@ Object.assign(products,{
  babytee:{name:'Personalised Baby T-shirt',sizes:babySizes,kind:'babytee',cardColour:'Lilac',price:null},
  bib:{name:'Personalised Baby Bib',sizes:babySizes,kind:'bib',cardColour:'White',price:null}
 });
-const garmentProduct=()=>!!products[selectedProduct()].kind;
+const garmentProduct=()=>!!products[selectedProduct()].kind&&products[selectedProduct()].category!=='homeware';
 const printRect={adult:[241,165,238,151],child:[258,170,204,129],babytee:[272,182,176,111],vest:[278,153,164,104],sleep:[279,144,162,103],bib:[282,212,156,99]};
 function renderGarment(ctx,kind,hex,side='front',art=null){
  const bg=ctx.createLinearGradient(0,0,720,480);bg.addColorStop(0,'#FBF2DF');bg.addColorStop(1,'#DDE0C5');ctx.fillStyle=bg;ctx.fillRect(0,0,720,480);
@@ -1325,6 +1334,65 @@ function renderGarment(ctx,kind,hex,side='front',art=null){
  // Side label is a UI concern; canvas remains only the product mock-up.
 }
 
+const cushionColours={'White':'#F7F7F2','Pink':'#EBC0CD','Light blue':'#ACD5E8','Grey':'#ADAFB0','Black':'#27292A','Cream':'#F0DFC0'};
+Object.assign(products,{
+ cushion:{name:'Personalised Cotton Cushion Cover',kind:'cushion',category:'homeware',price:null},
+ coaster:{name:'Personalised Coasters',kind:'coaster',category:'homeware',price:null},
+ magnet:{name:'Personalised Fridge Magnet',kind:'magnet',category:'homeware',price:null},
+ candle:{name:'Scented Candles',kind:'candle',category:'homeware',price:null}
+});
+const homeProduct=()=>products[selectedProduct()].category==='homeware';
+const isPreviewOnly=()=>products[selectedProduct()].price===null;
+const hasSides=()=>garmentProduct()||selectedProduct()==='cushion';
+const readyCandle=()=>selectedProduct()==='candle'&&$('candleKind').value==='Ready-made';
+const homeFields={
+ cushion:['cushionColour'],coaster:['coasterShape','coasterMaterial','coasterPack'],magnet:[],candle:['candleScent','candleKind']
+};
+const homeDefaults={cushion:{colour:'Cream'},coaster:{shape:'Round',material:'Wood',pack:'Individual'},magnet:{},candle:{scent:'Vanilla',kind:'Ready-made'}};
+const homeOptions=kind=>kind==='cushion'?{colour:$('cushionColour').value}:kind==='coaster'?{shape:$('coasterShape').value,material:$('coasterMaterial').value,pack:$('coasterPack').value}:kind==='candle'?{scent:$('candleScent').value,kind:$('candleKind').value}:{};
+const homePrintRect={cushion:[215,146,290,184],coaster:[238,163,244,155],magnet:[247,168,226,143],candle:[249,230,222,104]};
+function softRect(ctx,x,y,w,h,r){
+ ctx.beginPath();ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.quadraticCurveTo(x+w,y,x+w,y+r);ctx.lineTo(x+w,y+h-r);ctx.quadraticCurveTo(x+w,y+h,x+w-r,y+h);ctx.lineTo(x+r,y+h);ctx.quadraticCurveTo(x,y+h,x,y+h-r);ctx.lineTo(x,y+r);ctx.quadraticCurveTo(x,y,x+r,y);ctx.closePath();
+}
+function shaded(ctx,x,y,w,h,base){const g=ctx.createLinearGradient(x,y,x+w,y+h);g.addColorStop(0,tint(base,.29));g.addColorStop(.46,base);g.addColorStop(1,tint(base,-.19));return g;}
+function renderHome(ctx,kind,variant=homeDefaults[kind],side='front',art=null){
+ const bg=ctx.createLinearGradient(0,0,720,480);bg.addColorStop(0,'#FBF2DF');bg.addColorStop(1,'#DDE0C5');ctx.fillStyle=bg;ctx.fillRect(0,0,720,480);
+ if(kind==='cushion'){
+  const base=cushionColours[variant.colour]||cushionColours.Cream;
+  ctx.save();ctx.beginPath();ctx.moveTo(180,52);ctx.quadraticCurveTo(360,80,540,52);ctx.quadraticCurveTo(520,225,548,414);ctx.quadraticCurveTo(360,391,172,414);ctx.quadraticCurveTo(195,225,180,52);ctx.closePath();
+  ctx.shadowColor='#14281538';ctx.shadowBlur=18;ctx.shadowOffsetY=12;ctx.fillStyle=shaded(ctx,180,52,368,362,base);ctx.fill();ctx.shadowBlur=0;ctx.shadowOffsetY=0;ctx.strokeStyle=tint(base,-.28);ctx.lineWidth=2;ctx.stroke();ctx.clip();
+  const glow=ctx.createRadialGradient(328,178,20,360,238,230);glow.addColorStop(0,'#ffffff27');glow.addColorStop(.72,'#ffffff00');glow.addColorStop(1,'#17201825');ctx.fillStyle=glow;ctx.fillRect(160,40,400,390);
+  ctx.strokeStyle=tint(base,-.18);ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(192,66);ctx.quadraticCurveTo(360,92,528,66);ctx.moveTo(188,401);ctx.quadraticCurveTo(360,380,532,401);ctx.stroke();
+  if(side==='back'){ctx.strokeStyle=tint(base,-.25);ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(208,376);ctx.lineTo(512,376);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle=tint(base,-.35);ctx.fillRect(505,373,10,6);}
+  ctx.restore();
+ }else if(kind==='coaster'){
+  const material=variant.material||'Wood',round=variant.shape!=='Square',base=material==='Wood'?'#C9A377':material==='Slate'?'#4A4C4D':'#F3F2E9';
+  function shape(y){if(round){ctx.beginPath();ctx.arc(360,y+166,170,0,Math.PI*2);ctx.closePath();}else softRect(ctx,190,y,340,332,14);}
+  ctx.save();shape(79);ctx.shadowColor='#14281550';ctx.shadowBlur=17;ctx.shadowOffsetY=8;ctx.fillStyle=tint(base,-.32);ctx.fill();ctx.restore();
+  ctx.save();shape(68);ctx.fillStyle=shaded(ctx,190,68,340,332,base);ctx.fill();ctx.strokeStyle=tint(base,-.19);ctx.lineWidth=2;ctx.stroke();ctx.clip();
+  if(material==='Wood'){for(let i=0;i<24;i++){const y=66+i*15;ctx.beginPath();ctx.moveTo(175,y);ctx.bezierCurveTo(270,y+9,420,y-13,548,y+3);ctx.strokeStyle=i%3?'#70492622':'#70492642';ctx.lineWidth=i%3?1:2.2;ctx.stroke();}}
+  if(material==='Slate'){for(let i=0;i<95;i++){const x=193+(i*97)%335,y=71+(i*63)%327;ctx.fillStyle=i%2?'#ffffff13':'#00000022';ctx.fillRect(x,y,5+(i%5)*4,1+(i%3));}}
+  if(material==='Ceramic'){const g=ctx.createLinearGradient(190,0,530,0);g.addColorStop(0,'#ffffff00');g.addColorStop(.25,'#ffffff75');g.addColorStop(.55,'#ffffff00');ctx.fillStyle=g;ctx.fillRect(190,68,340,332);}
+  ctx.restore();
+ }else if(kind==='magnet'){
+  ctx.save();softRect(ctx,223,54,274,374,13);ctx.shadowColor='#14281550';ctx.shadowBlur=16;ctx.shadowOffsetY=8;ctx.fillStyle='#777a76';ctx.fill();ctx.restore();
+  softRect(ctx,223,49,274,374,13);ctx.fillStyle=shaded(ctx,223,49,274,374,'#F7F7F3');ctx.fill();ctx.strokeStyle='#D2D3C8';ctx.lineWidth=2;ctx.stroke();
+ }else if(kind==='candle'){
+  // Generic, unlit example jar; no fragrance-dependent wax colour is implied.
+  ctx.save();ctx.shadowColor='#14281545';ctx.shadowBlur=16;ctx.shadowOffsetY=10;
+  softRect(ctx,208,100,304,312,34);ctx.fillStyle=shaded(ctx,208,100,304,312,'#EFE2CA');ctx.fill();ctx.restore();
+  const glass=ctx.createLinearGradient(208,0,512,0);glass.addColorStop(0,'#D7C6A580');glass.addColorStop(.12,'#FFFFFF85');glass.addColorStop(.36,'#FFFFFF10');glass.addColorStop(.85,'#C4B09255');glass.addColorStop(1,'#B9A78780');softRect(ctx,208,100,304,312,34);ctx.fillStyle=glass;ctx.fill();ctx.strokeStyle='#B8AA92';ctx.lineWidth=2;ctx.stroke();
+  ellipse(ctx,360,100,151,39,'#F9F4E8');ellipse(ctx,360,100,140,31,'#E8DDC4');ctx.strokeStyle='#68564A';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(360,101);ctx.lineTo(362,87);ctx.stroke();
+  softRect(ctx,235,190,250,169,10);ctx.fillStyle='#FFFCF5';ctx.fill();ctx.strokeStyle='#D4C7A4';ctx.lineWidth=1.5;ctx.stroke();
+  ctx.fillStyle='#142815';ctx.textAlign='center';ctx.textBaseline='middle';
+  if(variant.kind==='Ready-made'||!art){ctx.font='23px Georgia';ctx.fillText('Doodle Daze',360,232,220);ctx.font='18px Georgia';ctx.fillText(variant.scent||'Vanilla',360,271,220);ctx.font='14px sans-serif';ctx.fillText('Scented candle',360,310,220);}
+  else{ctx.font='17px Georgia';ctx.fillText(variant.scent||'Vanilla',360,209,218);}
+ }
+ if(art&&!(kind==='candle'&&variant.kind==='Ready-made')){
+  const [x,y,w,h]=homePrintRect[kind];ctx.drawImage(art,x,y,w,h);
+ }
+}
+
 function wrapped(ctx,text,maxWidth,maxLines){
  const words=text.trim().split(/\s+/),lines=[];let line='';
  for(const word of words){
@@ -1356,7 +1424,8 @@ const drafts={}, variants={};
 const draftKey=()=>products[activeProduct].kind?activeProduct+':'+activeSide:'mugs';
 function captureDraft(){
  drafts[draftKey()]={text:$('personalText').value,font:$('fontChoice').value,colour:$('textColour').value,custom:$('customColour').value,instructions:$('instructions').value,image:uploadedImage,fileName:uploadedFileName,placements:JSON.parse(JSON.stringify(placements))};
- if(products[activeProduct].kind)variants[activeProduct]={size:$('garmentSize').value,colour:$('garmentColour').value};
+ if(products[activeProduct].category==='homeware')variants[activeProduct]=Object.fromEntries(homeFields[activeProduct].map(id=>[id,$(id).value]));
+ else if(products[activeProduct].kind)variants[activeProduct]={size:$('garmentSize').value,colour:$('garmentColour').value};
 }
 function restoreDraft(){
  uploadToken++;uploadPending=false;
@@ -1364,11 +1433,11 @@ function restoreDraft(){
  $('personalText').value=d.text||'';$('fontChoice').value=d.font||'DD0';$('textColour').value=d.colour||'#526348';$('customColour').value=d.custom||'#526348';$('instructions').value=d.instructions||'';
  uploadedImage=d.image||null;uploadedFileName=d.fileName||'';$('artUpload').value='';
  placements=d.placements?JSON.parse(JSON.stringify(d.placements)):{text:newPlacement(),image:newPlacement()};
- editMode=garmentProduct()?(uploadedImage?'image':'text'):'turn';
+ editMode=isPreviewOnly()?(uploadedImage?'image':'text'):'turn';
  $('rotation').value=0;
 }
 function chooseSide(side){
- if(!garmentProduct()||activeSide===side)return;
+ if(!hasSides()||activeSide===side)return;
  captureDraft();activeSide=side;restoreDraft();updateProduct();updatePreview();
 }
 function selectProduct(product){
@@ -1377,6 +1446,9 @@ function selectProduct(product){
  if(garmentProduct()){
   const pr=products[product];$('garmentSize').replaceChildren(...pr.sizes.map(v=>{const o=make('option',v);o.value=v;return o;}));
   $('garmentSize').value=variants[product]?.size||pr.sizes[0];$('garmentColour').value=variants[product]?.colour||pr.cardColour;
+ }else if(homeProduct()){
+  const defaults={cushionColour:'White',coasterShape:'Round',coasterMaterial:'Wood',coasterPack:'Individual',candleScent:'Vanilla',candleKind:'Ready-made'};
+  for(const id of homeFields[product])$(id).value=variants[product]?.[id]||defaults[id];
  }
  restoreDraft();updateProduct();updatePreview();
 }
@@ -1399,8 +1471,8 @@ function drawLayer(kind,w,h,paint){
  dc.save();dc.translate(geo.x,geo.y);dc.scale(geo.scale,geo.scale);dc.rotate(geo.angle*Math.PI/180);paint();dc.restore();
 }
 function drawArtwork(){
- dc.clearRect(0,0,600,380);layerMetrics={};
- const text=wording()||(!uploadedImage&&!garmentProduct()?'Your design here':'');
+ dc.clearRect(0,0,600,380);layerMetrics={};if(readyCandle())return;
+ const text=readyCandle()?'':wording()||(!uploadedImage&&!isPreviewOnly()?'Your design here':'');
  if(uploadedImage){
   const boxH=text?224:348, scale=Math.min(552/uploadedImage.width,boxH/uploadedImage.height);
   const w=uploadedImage.width*scale,h=uploadedImage.height*scale;
@@ -1460,6 +1532,7 @@ function renderMug(m=mug.getContext('2d'), degrees=Number($('rotation').value), 
 }
 function renderCurrent(){
  if(garmentProduct())renderGarment(mug.getContext('2d'),products[selectedProduct()].kind,garmentColours[$('garmentColour').value]||garmentColours.White,activeSide,design);
+ else if(homeProduct())renderHome(mug.getContext('2d'),selectedProduct(),homeOptions(selectedProduct()),activeSide,readyCandle()?null:design);
  else renderMug();
 }
 function render(){drawArtwork();renderCurrent();syncEditor();}
@@ -1468,13 +1541,13 @@ function pointLabel(value,axis){
  return Math.abs(Math.round(value))+'% '+(axis==='x'?(value<0?'left':'right'):(value<0?'up':'down'));
 }
 function syncEditor(){
- if(editMode==='image'&&!uploadedImage)editMode=garmentProduct()?'text':'turn';
- if(garmentProduct()&&editMode==='turn')editMode='text';
+ if(editMode==='image'&&!uploadedImage)editMode=isPreviewOnly()?'text':'turn';
+ if(isPreviewOnly()&&editMode==='turn')editMode='text';
  $('modeImage').disabled=!uploadedImage;$('removeArtwork').hidden=!uploadedImage;$('artworkName').hidden=!uploadedImage;$('artworkName').textContent=uploadedImage?'Selected image: '+(uploadedFileName||'Uploaded artwork'):'';
  for(const [kind,id] of [['turn','modeTurn'],['text','modeText'],['image','modeImage']])$(id).setAttribute('aria-pressed',String(kind===editMode));
  const moving=editMode!=='turn', geo=layerMetrics[editMode];
  $('layerControls').hidden=!moving;
- mug.classList.toggle('editing',moving);
+ mug.classList.toggle('editing',moving&&!readyCandle());
  $('modeHint').textContent=!moving?'Drag the mug to turn it, or select Move text or Move image to adjust your design.':editMode==='text'?'Drag the wording on the product, or use the placement sliders below.':'Drag your uploaded image on the product, or use the placement sliders below.';
  if(!moving)return;
  $('activeLayer').textContent=(editMode==='text'?'Text':'Image')+' placement';
@@ -1491,7 +1564,7 @@ function syncEditor(){
  $('xOutput').textContent=pointLabel(geo.xPct,'x');$('yOutput').textContent=pointLabel(geo.yPct,'y');
 }
 function setEditMode(kind){
- if(kind==='image'&&!uploadedImage||kind==='turn'&&garmentProduct())return;
+ if(readyCandle()||kind==='image'&&!uploadedImage||kind==='turn'&&isPreviewOnly())return;
  editMode=kind;if(kind!=='turn')$('rotation').value=0;render();
 }
 function resetPlacement(){placements={text:newPlacement(),image:newPlacement()};render();}
@@ -1519,25 +1592,36 @@ function renderProductCards(){
  renderMug($('colourCard').getContext('2d'),0,handleColours[cardColour],null);
  $('cardColourName').textContent=cardColour;
  document.querySelectorAll('.handle-swatch').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.handle===cardColour)));
- Object.entries(products).filter(([,p])=>p.kind).forEach(([key,p])=>renderGarment($('card-'+key).getContext('2d'),p.kind,garmentColours[p.cardColour]));
+ Object.entries(products).filter(([,p])=>p.kind&&p.category!=='homeware').forEach(([key,p])=>renderGarment($('card-'+key).getContext('2d'),p.kind,garmentColours[p.cardColour]));
+ Object.keys(homeDefaults).forEach(key=>renderHome($('card-'+key).getContext('2d'),key,homeDefaults[key]));
 }
 function updateProduct(){
- const product=products[selectedProduct()],qty=quantity(),garment=!!product.kind;
- $('handleField').hidden=selectedProduct()!=='colour';$('garmentOptions').hidden=!garment;
- $('sideTabs').hidden=!garment;$('rotationControls').hidden=garment;$('modeTurn').hidden=garment;
+ const key=selectedProduct(),product=products[key],qty=quantity(),garment=garmentProduct(),home=homeProduct(),unpriced=isPreviewOnly(),sides=hasSides(),ready=readyCandle();
+ $('handleField').hidden=key!=='colour';$('garmentOptions').hidden=!garment;$('homeOptions').hidden=!home;
+ for(const [k,id] of [['cushion','cushionOptions'],['coaster','coasterOptions'],['magnet','magnetOptions'],['candle','candleOptions']])$(id).hidden=key!==k;
+ $('homeSideNote').hidden=key!=='cushion';$('homeSideNote').textContent='Editing the '+activeSide;
+ $('personalFields').hidden=ready;$('designEditor').hidden=ready;$('resetPreviewButton').hidden=ready;
+ $('sideTabs').hidden=!sides;$('rotationControls').hidden=unpriced;$('modeTurn').hidden=unpriced;
  $('frontSide').setAttribute('aria-pressed',String(activeSide==='front'));$('backSide').setAttribute('aria-pressed',String(activeSide==='back'));
  $('editingSide').textContent='Editing the '+activeSide;
- $('resetPreviewButton').textContent=garment?'Reset '+activeSide:'Reset preview';$('savePreviewButton').textContent=garment?'Save '+activeSide+' preview':'Save preview';
- $('productHint').textContent=garment?'Choose a size and colour. Switch between front and back to personalise each side.':'Both mugs are 11oz.';
- $('previewCaption').textContent=garment?'Illustrative '+activeSide+' garment preview • actual print area depends on garment and size.':'Interactive 3D-style mug • Preview of the front print area.';
- mug.setAttribute('aria-label',garment?'Interactive '+activeSide+' garment mock-up':'Interactive rotating mug preview');
+ $('resetPreviewButton').textContent=sides?'Reset '+activeSide:'Reset preview';$('savePreviewButton').textContent=sides?'Save '+activeSide+' preview':'Save preview';
+ $('productHint').textContent=garment?'Choose a size and colour. Switch between front and back to personalise each side.':home?(key==='cushion'?'Choose a cover colour and personalise both sides.':key==='coaster'?'Choose shape, material and purchasing option.':key==='magnet'?'Personalise your rectangular magnet.':'Choose your fragrance and candle option.'):'Both mugs are 11oz.';
+ $('previewCaption').textContent=garment?'Illustrative '+activeSide+' garment preview • actual print area depends on garment and size.':home?(key==='candle'?'Example candle jar and label • final packaging will vary.':key==='coaster'?'Illustrative coaster preview • one coaster shown even when selecting a set.':key==='cushion'?'Illustrative '+activeSide+' cushion cover preview • insert not included.':'Illustrative magnet preview • actual print area may vary.'):'Interactive 3D-style mug • Preview of the front print area.';
+ mug.setAttribute('aria-label',garment?'Interactive '+activeSide+' garment mock-up':home?'Illustrative '+key+' mock-up':'Interactive rotating mug preview');
  $('chosenProduct').textContent=product.name;
- $('chosenDetails').textContent=garment?$('garmentSize').value+' · '+$('garmentColour').value:'11oz · '+handleName();
- $('unitPrice').textContent=garment?'Price coming soon':money(product.price);
- $('quantityField').hidden=garment;$('addToBasket').disabled=garment;
- $('addToBasket').textContent=garment?'Ordering coming soon':'Add to basket · '+money(product.price*qty);
- $('basketStatus').textContent=garment?'Clothing is available to design and preview. Prices and ordering will be added soon.':'Checkout is coming soon. Your basket is for reviewing your choices only.';
+ let details='11oz · '+handleName();
+ if(garment)details=$('garmentSize').value+' · '+$('garmentColour').value;
+ if(key==='cushion')details='45 × 45 cm · '+$('cushionColour').value+' · Cover only';
+ if(key==='coaster')details=$('coasterShape').value+' · '+$('coasterMaterial').value+' · '+$('coasterPack').value;
+ if(key==='magnet')details='5.5 × 7.5 cm';
+ if(key==='candle')details=$('candleScent').value+' · '+$('candleKind').value;
+ $('chosenDetails').textContent=details;
+ $('unitPrice').textContent=unpriced?'Price coming soon':money(product.price);
+ $('quantityField').hidden=unpriced;$('addToBasket').disabled=unpriced;
+ $('addToBasket').textContent=unpriced?'Ordering coming soon':'Add to basket · '+money(product.price*qty);
+ $('basketStatus').textContent=unpriced?'Available to explore and preview. Prices and ordering will be added soon.':'Checkout is coming soon. Your basket is for reviewing your choices only.';
  document.querySelectorAll('[data-garment-colour]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.garmentColour===$('garmentColour').value)));
+ document.querySelectorAll('[data-cushion-colour]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cushionColour===$('cushionColour').value)));
  render();
 }
 function customise(product){
@@ -1566,20 +1650,20 @@ function renderCart(){
  $('cartTotal').hidden=!cart.length;$('cartTotal').replaceChildren(make('span','Subtotal'),make('span',money(total)));
 }
 async function addToBasket(){
- if(garmentProduct())return;
+ if(isPreviewOnly())return;
  if(uploadPending){$('basketStatus').textContent='Please wait while your image loads.';return;}
  if(!wording()&&!uploadedImage){$('basketStatus').textContent='Please add wording or upload an image before adding a personalised mug.';$('personalText').focus();return;}
  const button=$('addToBasket');button.disabled=true;
  try{
  await updatePreview();
- if(garmentProduct())return;
+ if(isPreviewOnly())return;
  const product=products[selectedProduct()];
  // Make a front-facing snapshot without changing the customer's current rotation.
  const snap=document.createElement('canvas');snap.width=720;snap.height=480;renderMug(snap.getContext('2d'),0,handleHex(),design);
  const qty=quantity();
  cart.push({name:product.name,price:product.price,qty,handle:handleName(),text:wording(),font:$('fontChoice').selectedOptions[0].textContent,textColour:colour(),instructions:$('instructions').value.trim(),artwork:uploadedImage?.src||null,fileName:uploadedFileName,preview:snap.toDataURL('image/png'),placement:placementSnapshot(),composition:design.toDataURL('image/png')});
  $('basketStatus').textContent=qty+' mug'+(qty===1?'':'s')+' added to your basket.';renderCart();openCart();
- }finally{button.disabled=garmentProduct();}
+ }finally{button.disabled=isPreviewOnly();}
 }
 function openCart(){renderCart();$('cartModal').classList.add('open');$('cartModal').querySelector('.close').focus();}
 function closeCart(){$('cartModal').classList.remove('open');}
@@ -1591,6 +1675,11 @@ $('customiseClassic').onclick=()=>customise('classic');$('customiseColour').oncl
 document.querySelectorAll('.handle-swatch').forEach(b=>b.onclick=()=>{cardColour=b.dataset.handle;renderProductCards();});
 $('addToBasket').onclick=addToBasket;
 $('garmentColour').onchange=updateProduct;$('garmentSize').onchange=updateProduct;
+for(const fields of Object.values(homeFields))for(const id of fields)$(id).onchange=updateProduct;
+document.querySelectorAll('.home-customise').forEach(b=>b.onclick=()=>customise(b.dataset.homeProduct));
+for(const [name,hex] of Object.entries(cushionColours)){
+ const b=make('button');b.type='button';b.dataset.cushionColour=name;b.style.setProperty('--choice',hex);b.setAttribute('aria-label',name+' cushion cover');b.title=name;b.onclick=()=>{$('cushionColour').value=name;updateProduct();};$('cushionSwatches').append(b);
+}
 $('frontSide').onclick=()=>chooseSide('front');$('backSide').onclick=()=>chooseSide('back');
 document.querySelectorAll('.garment-customise').forEach(b=>b.onclick=()=>customise(b.dataset.product));
 for(const [name,hex] of Object.entries(garmentColours)){
@@ -1611,9 +1700,9 @@ function loadDesign(e){
  if(!file.type.startsWith('image/')||file.size>8*1024*1024){alert('Please choose an image under 8 MB.');e.target.value='';uploadedImage=null;updatePreview();return;}
  uploadPending=true;updatePreview();const reader=new FileReader();reader.onerror=()=>{if(token===uploadToken){uploadPending=false;alert('Could not read that image. Please try again.');updatePreview();}};reader.onload=()=>{const img=new Image();img.onload=()=>{if(token!==uploadToken)return;uploadPending=false;uploadedImage=img;uploadedFileName=file.name;editMode='image';$('rotation').value=0;updatePreview();};img.onerror=()=>{if(token!==uploadToken)return;uploadPending=false;alert('This image could not be opened. Try a JPG, PNG or WebP.');e.target.value='';uploadedImage=null;updatePreview();};img.src=reader.result;};reader.readAsDataURL(file);
 }
-function turn(delta){if(garmentProduct())return;if(editMode!=='turn'){editMode='turn';syncEditor();}let angle=Number($('rotation').value)+delta;angle=((angle+180)%360+360)%360-180;$('rotation').value=angle;renderMug();}
-function resetPreview(){uploadToken++;uploadPending=false;uploadedImage=null;uploadedFileName='';placements={text:newPlacement(),image:newPlacement()};editMode=garmentProduct()?'text':'turn';$('personalText').value='';$('artUpload').value='';$('fontChoice').value='DD0';$('textColour').selectedIndex=0;$('rotation').value=0;updatePreview();}
-async function downloadPreview(){await updatePreview();mug.toBlob(blob=>{if(!blob)return;const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=garmentProduct()?'doodle-daze-'+selectedProduct()+'-'+activeSide+'.png':'doodle-daze-mug.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);},'image/png');}
+function turn(delta){if(isPreviewOnly())return;if(editMode!=='turn'){editMode='turn';syncEditor();}let angle=Number($('rotation').value)+delta;angle=((angle+180)%360+360)%360-180;$('rotation').value=angle;renderMug();}
+function resetPreview(){uploadToken++;uploadPending=false;uploadedImage=null;uploadedFileName='';placements={text:newPlacement(),image:newPlacement()};editMode=isPreviewOnly()?'text':'turn';$('personalText').value='';$('artUpload').value='';$('fontChoice').value='DD0';$('textColour').selectedIndex=0;$('rotation').value=0;updatePreview();}
+async function downloadPreview(){await updatePreview();mug.toBlob(blob=>{if(!blob)return;const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=isPreviewOnly()?'doodle-daze-'+selectedProduct()+(hasSides()?'-'+activeSide:'')+'.png':'doodle-daze-mug.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);},'image/png');}
 $('fontChoice').addEventListener('change',updatePreview);$('textColour').addEventListener('change',updatePreview);
 $('customColour').addEventListener('input',()=>{$('textColour').value='custom';updatePreview();});
 document.querySelectorAll('.swatch').forEach(b=>b.addEventListener('click',()=>{$('textColour').value=b.dataset.color;updatePreview();}));
@@ -1623,7 +1712,7 @@ $('resetPlacement').onclick=resetPlacement;$('centreLayer').onclick=centreLayer;
 for(const [prop,id] of [['scale','layerSize'],['angle','layerAngle'],['x','layerX'],['y','layerY']])$(id).oninput=()=>changeLayer(prop,id);
 let drag=null;
 mug.addEventListener('pointerdown',e=>{
- if(e.pointerType==='mouse'&&e.button!==0)return;
+ if(readyCandle()||e.pointerType==='mouse'&&e.button!==0)return;
  drag={x:e.clientX,y:e.clientY,mode:editMode};mug.setPointerCapture(e.pointerId);
 });
 mug.addEventListener('pointermove',e=>{
@@ -1632,7 +1721,7 @@ mug.addEventListener('pointermove',e=>{
  if(drag.mode==='turn'){turn(dx*.75);return;}
  if(editMode!==drag.mode)return;
  const g=layerMetrics[editMode];if(!g)return;
- const rect=mug.getBoundingClientRect(),k=720/Math.max(1,rect.width),kx=garmentProduct()?600/printRect[products[selectedProduct()].kind][2]:600/(2*144*Math.sin(1.78/2)),ky=garmentProduct()?380/printRect[products[selectedProduct()].kind][3]:380/182;
+ const rect=mug.getBoundingClientRect(),k=720/Math.max(1,rect.width),kx=homeProduct()?600/homePrintRect[selectedProduct()][2]:garmentProduct()?600/printRect[products[selectedProduct()].kind][2]:600/(2*144*Math.sin(1.78/2)),ky=homeProduct()?380/homePrintRect[selectedProduct()][3]:garmentProduct()?380/printRect[products[selectedProduct()].kind][3]:380/182;
  // Translate horizontal/vertical pointer movement to distance on the front design.
  if(g.halfX>.5)placements[editMode].x=clamp(g.xPct+dx*k*kx/g.halfX*100,-100,100);
  if(g.halfY>.5)placements[editMode].y=clamp(g.yPct+dy*k*ky/g.halfY*100,-100,100);
