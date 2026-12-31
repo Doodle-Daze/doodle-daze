@@ -41,6 +41,11 @@ section[id],footer[id]{scroll-margin-top:130px}.font-sample{font-size:1.5rem;lin
 .product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:940px;margin:0 auto}.product-card{overflow:hidden;border:1px solid var(--line);background:#FFFCF5;border-radius:22px;box-shadow:0 10px 30px #1428150c;display:flex;flex-direction:column}.product-mockup{width:100%;height:auto;display:block;aspect-ratio:720/480}.product-info{padding:22px;display:flex;flex:1;flex-direction:column;align-items:flex-start}.product-meta{font-size:.79rem;color:var(--muted);font-weight:650;letter-spacing:.02em}.product-info h3{font:500 1.65rem Georgia,serif;color:var(--forest);margin:8px 0}.product-info p{margin:0 0 15px;color:var(--muted)}.product-bottom{display:flex;align-items:center;justify-content:space-between;width:100%;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:16px}.product-price{font-size:1.4rem;color:var(--forest);white-space:nowrap}.handle-swatches{display:flex;flex-wrap:wrap;gap:9px}.handle-swatch{width:30px;height:30px;border:1px solid #14281544;border-radius:50%;background:var(--choice)}.handle-swatch[aria-pressed=true]{outline:2px solid var(--forest);outline-offset:3px}.shop-note{text-align:center;margin:16px auto 0}.order-panel{margin-top:20px;background:#F7F5E8;border:1px solid var(--line);border-radius:14px;padding:16px}.order-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}.order-heading strong{color:var(--forest)}.order-actions{display:flex;align-items:flex-end;gap:10px;margin-top:14px}.order-actions label{display:block;font-size:.8rem;font-weight:650;margin-bottom:5px}.order-actions input{width:66px;padding:10px;border:1px solid var(--line);border-radius:10px;background:#FFFCF5}.order-actions .btn{flex:1}.cart-row{display:grid;grid-template-columns:100px 1fr;gap:12px;border-bottom:1px solid var(--line);padding:14px 0}.cart-row img{width:100%;border-radius:8px}.cart-row strong{color:var(--forest)}.cart-row p{font-size:.83rem;overflow-wrap:anywhere;margin:5px 0;color:var(--muted)}.cart-row .mini{margin-top:5px}.cart-total{display:flex;justify-content:space-between;font-weight:750;color:var(--forest);padding:14px 0}.cart-total[hidden],#handleField[hidden]{display:none}.cart-status{font-size:.82rem}.modal-card{max-width:600px}.preview-stage{position:relative}
 @media(max-width:640px){.product-grid{grid-template-columns:1fr;gap:18px}.product-info{padding:18px}.product-info h3{font-size:1.45rem}.order-actions{flex-wrap:wrap}.order-actions .btn{min-width:160px}.cart-row{grid-template-columns:82px 1fr}}
 
+
+/* Editing directly on the rotating preview */
+.design-editor{background:#F7F5E8;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:14px}.edit-heading{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:10px}.edit-heading h4{font:600 1.1rem Georgia,serif;color:var(--forest);margin:0}.edit-mode{display:flex;gap:6px;flex-wrap:wrap}.edit-mode .mini{flex:1;white-space:nowrap;padding:8px 10px}.edit-mode .mini[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:#FFFCF5}.edit-mode .mini:disabled{opacity:.45;cursor:not-allowed}.editor-hint{min-height:2.5em;margin:8px 0 0}.layer-controls{margin-top:12px;background:#FFFCF5;border-radius:11px;padding:12px}.layer-controls[hidden],.remove-art[hidden]{display:none}.editor-label{font-weight:700;font-size:.89rem;color:var(--forest);margin:0 0 8px}.range-field{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;align-items:center;margin-bottom:12px}.range-field label{font-size:.8rem;font-weight:650}.range-field output{font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums}.range-field input{grid-column:1/-1;accent-color:var(--forest);margin:0;width:100%;min-width:0}.edit-layer-actions{display:flex;flex-wrap:wrap;gap:6px}.edit-layer-actions .mini{flex:1;white-space:nowrap}.remove-art{margin-top:10px}.preview-stage canvas.editing{cursor:move;touch-action:none}.preview-stage canvas.editing:active{cursor:move}
+@media(max-width:760px){.edit-mode .mini{padding:9px 7px}.design-editor{padding:11px}.range-field{margin-bottom:14px}.range-field input{min-height:24px}.edit-layer-actions .mini{white-space:normal}}
+
 </style>
 <!-- Embedded fonts are distributed under the SIL Open Font License.
 Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
@@ -1208,15 +1213,28 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="field"><label for="personalText">Name or message</label><input id="personalText" maxlength="180" placeholder="Type your wording here" oninput="updatePreview()"></div>
 <div class="field"><label for="fontChoice">Lettering style</label><select id="fontChoice"><option value="DD0">Classic serif · Playfair Display</option><option value="DD1">Clean &amp; simple · DM Sans</option><option value="DD2">Handwritten · Caveat</option><option value="DD3">Elegant italic · Cormorant Garamond</option><option value="DD4">Bold &amp; playful · Fraunces</option><option value="DD5">Soft &amp; rounded · Nunito</option><option value="DD6">Modern capitals · Bebas Neue</option><option value="DD7">Vintage serif · Lora</option><option value="DD8">Minimalist · Raleway</option><option value="DD9">Friendly geometric · Poppins</option><option value="DD10">Fashion lettering · Bodoni Moda</option><option value="DD11">Typewriter · DM Mono</option></select><div class="font-sample" id="fontSample">Your beautiful words</div></div>
 <div class="field"><label for="textColour">Text colour</label><div class="colour-controls"><select id="textColour"><option value="#526348">Sage green</option><option value="#142815">Deep green</option><option value="#929B73">Olive</option><option value="#79B9A4">Mint</option><option value="#167A78">Teal</option><option value="#087A50">Emerald</option><option value="#141414">Black</option><option value="#333333">Charcoal</option><option value="#FFFFFF">White</option><option value="#FFF2D5">Cream</option><option value="#B18A42">Gold</option><option value="#B87333">Copper</option><option value="#714D36">Chocolate</option><option value="#C4A47C">Sand</option><option value="#9B6C75">Dusky rose</option><option value="#E4A2B5">Blush pink</option><option value="#D83384">Hot pink</option><option value="#C92D39">Red</option><option value="#792C49">Burgundy</option><option value="#E76B62">Coral</option><option value="#F3A67F">Peach</option><option value="#DE742D">Orange</option><option value="#D9AD23">Yellow</option><option value="#AA8BC8">Lilac</option><option value="#7445A5">Purple</option><option value="#243B72">Navy</option><option value="#74ADD8">Sky blue</option><option value="#2155C5">Royal blue</option><option value="custom">Custom colour</option></select><input id="customColour" type="color" value="#526348" aria-label="Choose any custom text colour" title="Choose any custom text colour"></div><div class="swatch-grid" role="group" aria-label="Text colour swatches"><button type="button" class="swatch" style="background:#526348" title="Sage green" aria-label="Sage green" aria-pressed="false" data-color="#526348"></button><button type="button" class="swatch" style="background:#142815" title="Deep green" aria-label="Deep green" aria-pressed="false" data-color="#142815"></button><button type="button" class="swatch" style="background:#929B73" title="Olive" aria-label="Olive" aria-pressed="false" data-color="#929B73"></button><button type="button" class="swatch" style="background:#79B9A4" title="Mint" aria-label="Mint" aria-pressed="false" data-color="#79B9A4"></button><button type="button" class="swatch" style="background:#167A78" title="Teal" aria-label="Teal" aria-pressed="false" data-color="#167A78"></button><button type="button" class="swatch" style="background:#087A50" title="Emerald" aria-label="Emerald" aria-pressed="false" data-color="#087A50"></button><button type="button" class="swatch" style="background:#141414" title="Black" aria-label="Black" aria-pressed="false" data-color="#141414"></button><button type="button" class="swatch" style="background:#333333" title="Charcoal" aria-label="Charcoal" aria-pressed="false" data-color="#333333"></button><button type="button" class="swatch" style="background:#FFFFFF" title="White" aria-label="White" aria-pressed="false" data-color="#FFFFFF"></button><button type="button" class="swatch" style="background:#FFF2D5" title="Cream" aria-label="Cream" aria-pressed="false" data-color="#FFF2D5"></button><button type="button" class="swatch" style="background:#B18A42" title="Gold" aria-label="Gold" aria-pressed="false" data-color="#B18A42"></button><button type="button" class="swatch" style="background:#B87333" title="Copper" aria-label="Copper" aria-pressed="false" data-color="#B87333"></button><button type="button" class="swatch" style="background:#714D36" title="Chocolate" aria-label="Chocolate" aria-pressed="false" data-color="#714D36"></button><button type="button" class="swatch" style="background:#C4A47C" title="Sand" aria-label="Sand" aria-pressed="false" data-color="#C4A47C"></button><button type="button" class="swatch" style="background:#9B6C75" title="Dusky rose" aria-label="Dusky rose" aria-pressed="false" data-color="#9B6C75"></button><button type="button" class="swatch" style="background:#E4A2B5" title="Blush pink" aria-label="Blush pink" aria-pressed="false" data-color="#E4A2B5"></button><button type="button" class="swatch" style="background:#D83384" title="Hot pink" aria-label="Hot pink" aria-pressed="false" data-color="#D83384"></button><button type="button" class="swatch" style="background:#C92D39" title="Red" aria-label="Red" aria-pressed="false" data-color="#C92D39"></button><button type="button" class="swatch" style="background:#792C49" title="Burgundy" aria-label="Burgundy" aria-pressed="false" data-color="#792C49"></button><button type="button" class="swatch" style="background:#E76B62" title="Coral" aria-label="Coral" aria-pressed="false" data-color="#E76B62"></button><button type="button" class="swatch" style="background:#F3A67F" title="Peach" aria-label="Peach" aria-pressed="false" data-color="#F3A67F"></button><button type="button" class="swatch" style="background:#DE742D" title="Orange" aria-label="Orange" aria-pressed="false" data-color="#DE742D"></button><button type="button" class="swatch" style="background:#D9AD23" title="Yellow" aria-label="Yellow" aria-pressed="false" data-color="#D9AD23"></button><button type="button" class="swatch" style="background:#AA8BC8" title="Lilac" aria-label="Lilac" aria-pressed="false" data-color="#AA8BC8"></button><button type="button" class="swatch" style="background:#7445A5" title="Purple" aria-label="Purple" aria-pressed="false" data-color="#7445A5"></button><button type="button" class="swatch" style="background:#243B72" title="Navy" aria-label="Navy" aria-pressed="false" data-color="#243B72"></button><button type="button" class="swatch" style="background:#74ADD8" title="Sky blue" aria-label="Sky blue" aria-pressed="false" data-color="#74ADD8"></button><button type="button" class="swatch" style="background:#2155C5" title="Royal blue" aria-label="Royal blue" aria-pressed="false" data-color="#2155C5"></button></div><div class="hint" id="colourHint">Choose a swatch or use the colour picker for any shade.</div></div>
-<div class="field"><label for="artUpload">Upload your own image or design</label><div class="upload"><input id="artUpload" type="file" accept="image/*" onchange="loadDesign(event)"><div class="hint">JPG, PNG or WebP image files. Please only upload artwork or photos you have permission to use.</div></div></div>
+<div class="field"><label for="artUpload">Upload your own image or design</label><div class="upload"><input id="artUpload" type="file" accept="image/*" onchange="loadDesign(event)"><div class="hint">JPG, PNG or WebP image files. Please only upload artwork or photos you have permission to use.</div><button class="mini remove-art" id="removeArtwork" type="button" hidden>Remove uploaded image</button></div></div>
 <div class="field"><label for="instructions">Extra instructions</label><textarea id="instructions" maxlength="1000" placeholder="Tell us about placement, colours, sizing or anything else you'd like us to know."></textarea></div>
 <p class="smallprint">This is an illustrative preview, not a guaranteed print proof. Final placement, colours and sizing depend on the chosen product and production method. We'll confirm details with you if needed.</p>
 </div>
 <div class="panel"><h3>Your live preview</h3>
 
 <div class="preview-stage"><canvas id="mugCanvas" width="720" height="480" aria-label="Interactive rotating mug preview"></canvas></div>
-<div class="rotation" id="rotationControls"><label for="rotation">Turn your mug</label><div class="rotation-row"><button type="button" class="mini" id="turnLeft" aria-label="Rotate left">↶</button><input id="rotation" type="range" min="-180" max="180" step="1" value="0" aria-label="Mug rotation in degrees"><button type="button" class="mini" id="turnRight" aria-label="Rotate right">↷</button></div><div class="hint">Drag the mug or move the slider to see it from different angles.</div></div>
-<div class="preview-caption" id="previewCaption">Interactive 3D-style mug • The design updates as you customise.</div><div class="preview-tools"><button class="mini" onclick="resetPreview()">Reset preview</button><button class="mini" onclick="downloadPreview()">Save preview</button></div><div class="order-panel"><div class="order-heading"><div><strong id="chosenProduct">Personalised Classic Mug</strong><div class="hint" id="chosenDetails">11oz · White</div></div><strong class="product-price" id="unitPrice">£5.99</strong></div><div class="order-actions"><div><label for="mugQty">Quantity</label><input type="number" min="1" max="99" value="1" id="mugQty"></div><button class="btn" type="button" id="addToBasket">Add to basket · £5.99</button></div><p class="smallprint" id="basketStatus" role="status">Checkout is coming soon. Your basket is for reviewing your choices only.</p></div></div>
+<div class="design-editor">
+<div class="edit-heading"><h4>Make it your own</h4><button class="mini" type="button" id="resetPlacement">Reset placement</button></div>
+<div class="edit-mode" role="group" aria-label="Drag on preview to"><button class="mini" type="button" id="modeTurn" aria-pressed="true">Turn mug</button><button class="mini" type="button" id="modeText" aria-pressed="false">Move text</button><button class="mini" type="button" id="modeImage" aria-pressed="false" disabled>Move image</button></div>
+<p class="hint editor-hint" id="modeHint" aria-live="polite">Drag the mug to turn it, or select Move text or Move image to adjust your design.</p>
+<div class="layer-controls" id="layerControls" hidden>
+<div class="editor-label" id="activeLayer">Text placement</div>
+<div class="range-field"><label for="layerSize">Size</label><output id="sizeOutput" for="layerSize">100%</output><input type="range" id="layerSize" min="25" max="180" step="1" value="100"></div>
+<div class="range-field"><label for="layerAngle">Rotation</label><output id="angleOutput" for="layerAngle">0°</output><input type="range" id="layerAngle" min="-180" max="180" step="1" value="0"></div>
+<div class="range-field"><label for="layerX">Left / right</label><output id="xOutput" for="layerX">Centre</output><input type="range" id="layerX" min="-100" max="100" step="1" value="0"></div>
+<div class="range-field"><label for="layerY">Up / down</label><output id="yOutput" for="layerY">Centre</output><input type="range" id="layerY" min="-100" max="100" step="1" value="0"></div>
+<div class="edit-layer-actions"><button class="mini" type="button" id="centreLayer">Centre selected item</button><button class="mini" type="button" id="resetLayer">Reset selected item</button></div>
+<p class="hint">Adjustments stay within the front printable preview area. Text and image can overlap.</p>
+</div></div>
+<div class="rotation" id="rotationControls"><label for="rotation">Turn your mug</label><div class="rotation-row"><button type="button" class="mini" id="turnLeft" aria-label="Rotate left">↶</button><input id="rotation" type="range" min="-180" max="180" step="1" value="0" aria-label="Mug rotation in degrees"><button type="button" class="mini" id="turnRight" aria-label="Rotate right">↷</button></div><div class="hint">Use the slider or arrows to turn the mug at any time.</div></div>
+<div class="preview-caption" id="previewCaption">Interactive 3D-style mug • Preview of the front print area.</div><div class="preview-tools"><button class="mini" onclick="resetPreview()">Reset preview</button><button class="mini" onclick="downloadPreview()">Save preview</button></div><div class="order-panel"><div class="order-heading"><div><strong id="chosenProduct">Personalised Classic Mug</strong><div class="hint" id="chosenDetails">11oz · White</div></div><strong class="product-price" id="unitPrice">£5.99</strong></div><div class="order-actions"><div><label for="mugQty">Quantity</label><input type="number" min="1" max="99" value="1" id="mugQty"></div><button class="btn" type="button" id="addToBasket">Add to basket · £5.99</button></div><p class="smallprint" id="basketStatus" role="status">Checkout is coming soon. Your basket is for reviewing your choices only.</p></div></div>
 </div>
 <div class="steps"><div class="step"><b>1. Choose your item</b><span>Browse the products and select the one you'd love to personalise.</span></div><div class="step"><b>2. Make it yours</b><span>Add wording, upload a picture or design, and share your instructions.</span></div><div class="step"><b>3. Review and order</b><span>Check your preview and add your personalised mug to your basket. Checkout is coming soon.</span></div></div>
 </section>
@@ -1263,20 +1281,44 @@ function fitText(ctx,text,areaH,maxSize,maxLines){
  // Very long unbroken strings are scaled rather than dropping characters.
  ctx.font='12px '+family();return {size:12,lines:[text]};
 }
+// Independent editable layers. Coordinates are percentages of available movement
+// inside the front print area, so resizing and rotation never clip the design.
+const newPlacement=()=>({x:0,y:null,scale:100,angle:0});
+let placements={text:newPlacement(),image:newPlacement()}, editMode='turn', layerMetrics={};
+const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
+function defaultY(kind){
+ return uploadedImage&&wording()?(kind==='text'?88:-88):0;
+}
+function layerPosition(kind,w,h){
+ const state=placements[kind], rad=state.angle*Math.PI/180, c=Math.abs(Math.cos(rad)), sn=Math.abs(Math.sin(rad));
+ const bw=Math.max(1,w*c+h*sn),bh=Math.max(1,w*sn+h*c);
+ const maxScale=Math.max(1,Math.min(180,Math.floor(100*Math.min(576/bw,356/bh))));
+ const percent=clamp(state.scale,Math.min(25,maxScale),maxScale), scale=percent/100;
+ const halfX=Math.max(0,(576-bw*scale)/2),halfY=Math.max(0,(356-bh*scale)/2);
+ const x=clamp(state.x,-100,100),y=clamp(state.y===null?defaultY(kind):state.y,-100,100);
+ return {x:300+halfX*x/100,y:190+halfY*y/100,xPct:x,yPct:y,angle:state.angle,scale,percent,maxScale,halfX,halfY};
+}
+function drawLayer(kind,w,h,paint){
+ const geo=layerPosition(kind,w,h);layerMetrics[kind]=geo;
+ dc.save();dc.translate(geo.x,geo.y);dc.scale(geo.scale,geo.scale);dc.rotate(geo.angle*Math.PI/180);paint();dc.restore();
+}
 function drawArtwork(){
- dc.clearRect(0,0,600,380);
+ dc.clearRect(0,0,600,380);layerMetrics={};
  const text=wording()||(!uploadedImage?'Your design here':'');
  if(uploadedImage){
-  const boxH=text?232:348, scale=Math.min(552/uploadedImage.width,boxH/uploadedImage.height);
+  const boxH=text?224:348, scale=Math.min(552/uploadedImage.width,boxH/uploadedImage.height);
   const w=uploadedImage.width*scale,h=uploadedImage.height*scale;
-  dc.drawImage(uploadedImage,(600-w)/2,(boxH-h)/2+14,w,h);
+  drawLayer('image',w,h,()=>dc.drawImage(uploadedImage,-w/2,-h/2,w,h));
  }
  if(text){
-  const areaTop=uploadedImage?245:0, areaH=380-areaTop;
+  const areaH=uploadedImage?135:380;
   const {size,lines}=fitText(dc,text,areaH,uploadedImage?62:90,uploadedImage?2:4);
   dc.font=size+'px '+family();
-  dc.fillStyle=colour();dc.textAlign='center';dc.textBaseline='middle';
-  const lineH=size*1.12; lines.forEach((line,i)=>dc.fillText(line,300,areaTop+areaH/2+(i-(lines.length-1)/2)*lineH,550));
+  const lineH=size*1.15,w=Math.min(550,Math.max(...lines.map(line=>dc.measureText(line).width)))+12,h=lineH*lines.length+8;
+  drawLayer('text',w,h,()=>{
+   dc.font=size+'px '+family();dc.fillStyle=colour();dc.textAlign='center';dc.textBaseline='middle';
+   lines.forEach((line,i)=>dc.fillText(line,0,(i-(lines.length-1)/2)*lineH,550));
+  });
  }
 }
 function ellipse(ctx,x,y,rx,ry,fill){ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();}
@@ -1320,7 +1362,57 @@ function renderMug(m=mug.getContext('2d'), degrees=Number($('rotation').value), 
  m.beginPath();m.ellipse(cx,top,r-4,ry-3,0,0,Math.PI);m.strokeStyle='#fff';m.lineWidth=5;m.stroke();
  if(hz>0.12)handle();
 }
-function render(){drawArtwork();renderMug();}
+function render(){drawArtwork();renderMug();syncEditor();}
+function pointLabel(value,axis){
+ if(Math.abs(value)<1)return 'Centre';
+ return Math.abs(Math.round(value))+'% '+(axis==='x'?(value<0?'left':'right'):(value<0?'up':'down'));
+}
+function syncEditor(){
+ if(editMode==='image'&&!uploadedImage)editMode='turn';
+ $('modeImage').disabled=!uploadedImage;$('removeArtwork').hidden=!uploadedImage;
+ for(const [kind,id] of [['turn','modeTurn'],['text','modeText'],['image','modeImage']])$(id).setAttribute('aria-pressed',String(kind===editMode));
+ const moving=editMode!=='turn', geo=layerMetrics[editMode];
+ $('layerControls').hidden=!moving;
+ mug.classList.toggle('editing',moving);
+ $('modeHint').textContent=!moving?'Drag the mug to turn it, or select Move text or Move image to adjust your design.':editMode==='text'?'Drag the wording on the mug, or use the placement sliders below.':'Drag your uploaded image on the mug, or use the placement sliders below.';
+ if(!moving)return;
+ $('activeLayer').textContent=(editMode==='text'?'Text':'Image')+' placement';
+ if(!geo){
+  $('modeHint').textContent='Enter wording to adjust your text.';
+  for(const id of ['layerSize','layerAngle','layerX','layerY','centreLayer','resetLayer'])$(id).disabled=true;
+  return;
+ }
+ for(const id of ['layerSize','layerAngle','layerX','layerY','centreLayer','resetLayer'])$(id).disabled=false;
+ $('layerSize').max=geo.maxScale;$('layerSize').min=Math.min(25,geo.maxScale);$('layerSize').value=geo.percent;
+ $('layerAngle').value=geo.angle;$('layerX').value=Math.round(geo.xPct);$('layerY').value=Math.round(geo.yPct);
+ $('layerX').disabled=geo.halfX<.5;$('layerY').disabled=geo.halfY<.5;
+ $('sizeOutput').textContent=Math.round(geo.percent)+'%';$('angleOutput').textContent=geo.angle+'°';
+ $('xOutput').textContent=pointLabel(geo.xPct,'x');$('yOutput').textContent=pointLabel(geo.yPct,'y');
+}
+function setEditMode(kind){
+ if(kind==='image'&&!uploadedImage)return;
+ editMode=kind;if(kind!=='turn')$('rotation').value=0;render();
+}
+function resetPlacement(){placements={text:newPlacement(),image:newPlacement()};render();}
+function changeLayer(prop,id){
+ if(editMode==='turn'||!layerMetrics[editMode])return;
+ placements[editMode][prop]=Number($(id).value);render();
+}
+function centreLayer(){
+ if(editMode==='turn')return;placements[editMode].x=0;placements[editMode].y=0;render();
+}
+function resetLayer(){if(editMode==='turn')return;placements[editMode]=newPlacement();render();}
+function removeArtwork(){
+ uploadToken++;uploadPending=false;uploadedImage=null;$('artUpload').value='';placements.image=newPlacement();
+ if(editMode==='image')editMode='turn';updatePreview();
+}
+function placementSnapshot(){
+ const result={};
+ for(const kind of ['text','image'])if(layerMetrics[kind]){
+  const g=layerMetrics[kind];result[kind]={centreX:g.x,centreY:g.y,scale:g.percent,rotation:g.angle};
+ }
+ return result;
+}
 function renderProductCards(){
  renderMug($('classicCard').getContext('2d'),0,'#f6f6ef',null);
  renderMug($('colourCard').getContext('2d'),0,handleColours[cardColour],null);
@@ -1353,6 +1445,7 @@ function renderCart(){
   const detail=make('div');detail.append(make('strong',item.name),make('p','11oz · '+item.handle+' · Quantity '+item.qty),make('p',item.text?'Wording: '+item.text:'No wording'),make('p','Font: '+item.font+' · Text colour: '+item.textColour));
   if(item.artwork)detail.append(make('p','Uploaded image: '+item.fileName));
   if(item.instructions)detail.append(make('p','Instructions: '+item.instructions));
+  if(item.placement)detail.append(make('p','Design placement saved with preview.'));
   detail.append(make('strong',money(item.price*item.qty)));
   const remove=make('button','Remove','mini');remove.type='button';remove.onclick=()=>{cart.splice(index,1);renderCart();};detail.append(make('br'),remove);row.append(detail);items.append(row);
  });
@@ -1370,7 +1463,7 @@ async function addToBasket(){
  // Make a front-facing snapshot without changing the customer's current rotation.
  const snap=document.createElement('canvas');snap.width=720;snap.height=480;renderMug(snap.getContext('2d'),0,handleHex(),design);
  const qty=quantity();
- cart.push({name:product.name,price:product.price,qty,handle:handleName(),text:wording(),font:$('fontChoice').selectedOptions[0].textContent,textColour:colour(),instructions:$('instructions').value.trim(),artwork:uploadedImage?.src||null,fileName:$('artUpload').files?.[0]?.name||'',preview:snap.toDataURL('image/png')});
+ cart.push({name:product.name,price:product.price,qty,handle:handleName(),text:wording(),font:$('fontChoice').selectedOptions[0].textContent,textColour:colour(),instructions:$('instructions').value.trim(),artwork:uploadedImage?.src||null,fileName:$('artUpload').files?.[0]?.name||'',preview:snap.toDataURL('image/png'),placement:placementSnapshot(),composition:design.toDataURL('image/png')});
  $('basketStatus').textContent=qty+' mug'+(qty===1?'':'s')+' added to your basket.';renderCart();openCart();
  }finally{button.disabled=false;}
 }
@@ -1393,20 +1486,38 @@ async function updatePreview(){
  if(request===fontRequest)render();
 }
 function loadDesign(e){
- const file=e.target.files?.[0], token=++uploadToken;uploadPending=false;uploadedImage=null;
+ const file=e.target.files?.[0], token=++uploadToken;uploadPending=false;uploadedImage=null;placements.image=newPlacement();if(editMode==='image')editMode='turn';
  if(!file){uploadedImage=null;updatePreview();return;}
  if(!file.type.startsWith('image/')||file.size>8*1024*1024){alert('Please choose an image under 8 MB.');e.target.value='';uploadedImage=null;updatePreview();return;}
- uploadPending=true;const reader=new FileReader();reader.onerror=()=>{if(token===uploadToken){uploadPending=false;alert('Could not read that image. Please try again.');updatePreview();}};reader.onload=()=>{const img=new Image();img.onload=()=>{if(token!==uploadToken)return;uploadPending=false;uploadedImage=img;updatePreview();};img.onerror=()=>{if(token!==uploadToken)return;uploadPending=false;alert('This image could not be opened. Try a JPG, PNG or WebP.');e.target.value='';uploadedImage=null;updatePreview();};img.src=reader.result;};reader.readAsDataURL(file);
+ uploadPending=true;updatePreview();const reader=new FileReader();reader.onerror=()=>{if(token===uploadToken){uploadPending=false;alert('Could not read that image. Please try again.');updatePreview();}};reader.onload=()=>{const img=new Image();img.onload=()=>{if(token!==uploadToken)return;uploadPending=false;uploadedImage=img;editMode='image';$('rotation').value=0;updatePreview();};img.onerror=()=>{if(token!==uploadToken)return;uploadPending=false;alert('This image could not be opened. Try a JPG, PNG or WebP.');e.target.value='';uploadedImage=null;updatePreview();};img.src=reader.result;};reader.readAsDataURL(file);
 }
-function turn(delta){let angle=Number($('rotation').value)+delta;angle=((angle+180)%360+360)%360-180;$('rotation').value=angle;renderMug();}
-function resetPreview(){uploadToken++;uploadPending=false;uploadedImage=null;$('personalText').value='';$('artUpload').value='';$('fontChoice').value='DD0';$('textColour').selectedIndex=0;$('rotation').value=0;updatePreview();}
+function turn(delta){if(editMode!=='turn'){editMode='turn';syncEditor();}let angle=Number($('rotation').value)+delta;angle=((angle+180)%360+360)%360-180;$('rotation').value=angle;renderMug();}
+function resetPreview(){uploadToken++;uploadPending=false;uploadedImage=null;placements={text:newPlacement(),image:newPlacement()};editMode='turn';$('personalText').value='';$('artUpload').value='';$('fontChoice').value='DD0';$('textColour').selectedIndex=0;$('rotation').value=0;updatePreview();}
 async function downloadPreview(){await updatePreview();mug.toBlob(blob=>{if(!blob)return;const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='doodle-daze-mug.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);},'image/png');}
 $('fontChoice').addEventListener('change',updatePreview);$('textColour').addEventListener('change',updatePreview);
 $('customColour').addEventListener('input',()=>{$('textColour').value='custom';updatePreview();});
 document.querySelectorAll('.swatch').forEach(b=>b.addEventListener('click',()=>{$('textColour').value=b.dataset.color;updatePreview();}));
-$('rotation').oninput=()=>renderMug();$('turnLeft').onclick=()=>turn(-30);$('turnRight').onclick=()=>turn(30);
-let drag=null;mug.addEventListener('pointerdown',e=>{drag=e.clientX;mug.setPointerCapture(e.pointerId);});
-mug.addEventListener('pointermove',e=>{if(drag===null)return;const delta=e.clientX-drag;drag=e.clientX;turn(delta*.75);});
+$('rotation').oninput=()=>{if(editMode!=='turn'){editMode='turn';syncEditor();}renderMug();};$('turnLeft').onclick=()=>turn(-30);$('turnRight').onclick=()=>turn(30);
+$('modeTurn').onclick=()=>setEditMode('turn');$('modeText').onclick=()=>setEditMode('text');$('modeImage').onclick=()=>setEditMode('image');
+$('resetPlacement').onclick=resetPlacement;$('centreLayer').onclick=centreLayer;$('resetLayer').onclick=resetLayer;$('removeArtwork').onclick=removeArtwork;
+for(const [prop,id] of [['scale','layerSize'],['angle','layerAngle'],['x','layerX'],['y','layerY']])$(id).oninput=()=>changeLayer(prop,id);
+let drag=null;
+mug.addEventListener('pointerdown',e=>{
+ if(e.pointerType==='mouse'&&e.button!==0)return;
+ drag={x:e.clientX,y:e.clientY,mode:editMode};mug.setPointerCapture(e.pointerId);
+});
+mug.addEventListener('pointermove',e=>{
+ if(!drag)return;
+ const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.x=e.clientX;drag.y=e.clientY;
+ if(drag.mode==='turn'){turn(dx*.75);return;}
+ if(editMode!==drag.mode)return;
+ const g=layerMetrics[editMode];if(!g)return;
+ const rect=mug.getBoundingClientRect(),k=720/Math.max(1,rect.width),kx=600/(2*144*Math.sin(1.78/2)),ky=380/182;
+ // Translate horizontal/vertical pointer movement to distance on the front design.
+ if(g.halfX>.5)placements[editMode].x=clamp(g.xPct+dx*k*kx/g.halfX*100,-100,100);
+ if(g.halfY>.5)placements[editMode].y=clamp(g.yPct+dy*k*ky/g.halfY*100,-100,100);
+ render();
+});
 ['pointerup','pointercancel','lostpointercapture'].forEach(name=>mug.addEventListener(name,()=>drag=null));
 updatePreview();
 
