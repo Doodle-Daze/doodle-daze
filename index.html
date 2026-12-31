@@ -212,6 +212,28 @@ a.btn{text-decoration:none;display:inline-block}
 .about-next{text-align:center;padding:28px 0 0}
 @media(max-width:820px){.about-story{grid-template-columns:1fr;gap:26px}.about-photos{max-width:570px;width:100%;margin:0 auto}.about-mascot{grid-template-columns:1fr;gap:17px}.about-mascot img{max-width:400px;margin:auto}.about-copy p{font-size:1rem;line-height:1.7}}
 @media(max-width:480px){.about-page{padding-top:20px}.about-photos{padding:8px}.about-photo-pair{gap:7px;margin-top:7px}.story-quote{padding:17px 19px}.about-mascot{padding:17px}}
+/* Frequently asked questions */
+.faq-page{max-width:1120px;padding-top:28px}
+.faq-page .section-head h1{font:500 clamp(2.35rem,5vw,3.85rem)/1.1 Georgia,serif;color:var(--forest);margin:0 0 12px}
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+.faq-group{min-width:0;background:#FFFCF5;border:1px solid var(--line);border-radius:20px;padding:23px 24px 10px}
+.faq-group h2{font:500 1.65rem/1.2 Georgia,serif;color:var(--forest);margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.faq-group details{border-bottom:1px solid var(--line)}
+.faq-group details:last-child{border-bottom:0}
+.faq-group summary{display:flex;align-items:center;justify-content:space-between;gap:14px;list-style:none;padding:16px 0;color:var(--forest);font-weight:680;font-size:.94rem;cursor:pointer;line-height:1.45}
+.faq-group summary::-webkit-details-marker{display:none}
+.faq-group summary::after{content:"+";font-size:1.22rem;line-height:1;background:#E9EBD9;border-radius:50%;min-width:29px;height:29px;display:grid;place-items:center;color:var(--forest);font-weight:400}
+.faq-group details[open] summary::after{content:"−";background:var(--forest);color:#fff}
+.faq-group .faq-answer{color:var(--muted);line-height:1.65;font-size:.92rem;padding:0 32px 15px 0}
+.faq-answer p{margin:0 0 10px}
+.faq-answer p:last-child{margin:0}
+.faq-answer a{color:var(--forest);text-underline-offset:3px}
+.faq-help{margin:28px 0 0;background:#E9EBD9;border:1px solid #D4D7B9;border-radius:18px;padding:23px 26px;display:flex;align-items:center;justify-content:space-between;gap:19px}
+.faq-help h2{font:500 1.55rem Georgia,serif;color:var(--forest);margin:0 0 6px}
+.faq-help p{margin:0;color:var(--muted)}
+.faq-help .btn{white-space:nowrap}
+@media(max-width:760px){.faq-grid{grid-template-columns:1fr;gap:14px}.faq-group{padding:20px 18px 5px}.faq-help{align-items:flex-start;flex-direction:column;padding:20px}.faq-page{padding-top:20px}}
+@media(max-width:420px){.navlinks{gap:5px 12px}.faq-group .faq-answer{padding-right:0}}
 </style>
 <!-- Embedded fonts are distributed under the SIL Open Font License.
 Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
@@ -1359,7 +1381,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="topbar">Thoughtful gifts • Personal touches • Made just for you</div>
 <header class="header"><nav class="nav">
 <a class="brand" href="#home" aria-label="Doodle Daze home"><img src="doodle-daze-logo.png" alt="Doodle Daze logo" onerror="this.style.display='none'"><span><strong>Doodle Daze</strong><small>Make your world your own</small></span></a>
-<div class="navlinks"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#studio">Personalise</a><a href="#delivery">Delivery</a><a href="#about">About us</a><a href="#contact">Contact</a></div>
+<div class="navlinks"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#studio">Personalise</a><a href="#delivery">Delivery</a><a href="#about">About us</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></div>
 <button class="cartbtn" type="button" onclick="openCart()" aria-haspopup="dialog" aria-controls="cartModal">Basket <span class="cart-count" id="cartCount">0</span></button>
 </nav></header>
 <main id="mainContent"><div id="homePage">
@@ -1446,8 +1468,40 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </div>
   <div class="about-next"><a class="btn secondary" href="#shop">Explore my creations</a></div>
 </section>
+<section class="section faq-page" id="faq" hidden>
+  <div class="shop-breadcrumb"><a href="#home">Home</a> / FAQs</div>
+  <div class="section-head"><h1>Frequently asked questions</h1><p>A little help with shopping, personalising and receiving your Doodle Daze creations.</p></div>
+  <div class="faq-grid">
+    <section class="faq-group" aria-labelledby="faq-personalise"><h2 id="faq-personalise">Personalising your gifts</h2>
+      <details><summary>How do I personalise a product?</summary><div class="faq-answer"><p>Choose a product from the shop, select Personalise and add your own wording or picture. You can choose your lettering style, text colour and available product options, then adjust the design in the live preview.</p><p><a href="#studio">Try the personalisation studio.</a></p></div></details>
+      <details><summary>Can I upload my own photo or artwork?</summary><div class="faq-answer"><p>Yes. The studio accepts JPG, PNG and WebP images up to 8 MB. Only use images you own or have permission to use. A sharp, well-lit original is best; ideally choose one with at least 1,000 pixels on its shortest side.</p></div></details>
+      <details><summary>Can I see my design before ordering?</summary><div class="faq-answer"><p>Yes! Use the interactive live preview to see your wording, colour choices, artwork and placement. Some products have a front-and-back view, and you can rotate mugs. You can also save the preview image.</p><p>The preview is illustrative, not an exact print proof. Colours, placement and sizing may differ on the finished product.</p></div></details>
+      <details><summary>Can I choose a ready-made design?</summary><div class="faq-answer"><p>A selection of ready-made creations is already pictured in the shop. Our separate artwork library for personalisation is still being developed. You can create your own design in the meantime.</p></div></details>
+      <details><summary>Can I personalise both sides?</summary><div class="faq-answer"><p>It depends on the product. The personalisation studio shows front and back controls for products with those options. For the matching tote and cosmetic bag set, each bag has its own front design.</p></div></details>
+    </section>
+    <section class="faq-group" aria-labelledby="faq-orders"><h2 id="faq-orders">Shopping &amp; orders</h2>
+      <details><summary>Can I place an order yet?</summary><div class="faq-answer"><p>Online checkout and payment are not available yet. You can browse the collections, create previews and add priced personalised mugs to your basket while the shop is being prepared for launch.</p></div></details>
+      <details><summary>Can I change my design or quantity?</summary><div class="faq-answer"><p>Yes. Open your basket and select Edit design. Make your changes and select Save changes to update the item, or cancel to keep your original design. You can adjust quantities or remove an item directly in the basket.</p></div></details>
+      <details><summary>Will my basket be remembered?</summary><div class="faq-answer"><p>Basket items, including saved personalised designs, are stored in your browser on this device where browser storage is available. They may not be available on another device or after clearing browser data. On a shared device, remove items when you are finished.</p></div></details>
+      <details><summary>Why are some products marked Price coming soon?</summary><div class="faq-answer"><p>Some product prices and stock details are still being finalised. You can explore and preview those products, but cannot add unpriced items to your basket yet.</p></div></details>
+      <details><summary>What if I need to change or return an order?</summary><div class="faq-answer"><p>Online ordering is not open yet. Our full cancellation and returns information will be added before launch. In the meantime, please <a href="mailto:doodle_daze@outlook.com">contact us</a> if you have a question.</p></div></details>
+    </section>
+    <section class="faq-group" aria-labelledby="faq-delivery"><h2 id="faq-delivery">Delivery &amp; dispatch</h2>
+      <details><summary>Do you offer local delivery?</summary><div class="faq-answer"><p>Local delivery is planned at £1 per order for addresses within 5 miles of Hythe, near Southampton. Select local delivery in your basket for an estimated total. Eligibility is subject to confirmation; automatic postcode checking is not yet available.</p></div></details>
+      <details><summary>Where do you post to?</summary><div class="faq-answer"><p>Postal delivery is planned for the UK only. Postage will be based on the packed parcel size and weight. Postal prices are still to be confirmed.</p></div></details>
+      <details><summary>How long will my order take?</summary><div class="faq-answer"><p>Once orders open, estimated dispatch is 1–3 working days for ready-made products and 3–7 working days for personalised products. Delivery time is additional; these are not guaranteed arrival dates.</p><p><a href="#delivery">Read our delivery information.</a></p></div></details>
+      <details><summary>Can you make something for a particular occasion?</summary><div class="faq-answer"><p>If you have a special occasion or date in mind, <a href="mailto:doodle_daze@outlook.com">get in touch</a> to discuss your ideas and check what may be possible.</p></div></details>
+    </section>
+    <section class="faq-group" aria-labelledby="faq-care"><h2 id="faq-care">Product care &amp; help</h2>
+      <details><summary>How should I care for my personalised products?</summary><div class="faq-answer"><p>Care depends on the material and personalisation method. Follow the care instructions supplied for the specific product. Please ask before using a dishwasher, microwave, washing machine or other cleaning method if you are unsure; product-specific care information is still being finalised.</p></div></details>
+      <details><summary>How do I contact Doodle Daze?</summary><div class="faq-answer"><p>You can email <a href="mailto:doodle_daze@outlook.com">doodle_daze@outlook.com</a> or find Doodle Daze on <a href="https://www.facebook.com/share/19Me5Xozkd/" target="_blank" rel="noopener">Facebook</a>.</p></div></details>
+      <details><summary>Who is Lottie?</summary><div class="faq-answer"><p>Lottie is our little animated Border Terrier mascot! Try a dog bandana in the personalisation studio and she'll model it for you.</p><p><a href="#pets">Meet Lottie in the pet collection.</a></p></div></details>
+    </section>
+  </div>
+  <div class="faq-help"><div><h2>Still have a question?</h2><p>Get in touch with Doodle Daze to talk about your ideas or ask for help.</p></div><a class="btn" href="mailto:doodle_daze@outlook.com">Email Doodle Daze</a></div>
+</section>
 </main>
-<footer class="footer" id="contact"><div class="footer-inner"><div><div style="font:2rem Georgia,serif">Doodle Daze</div><p>Make your world your own.</p><p>Personalised gifts and creative finds.</p><p><a href="#delivery">Delivery information</a> · <a href="#about">About us</a></p></div><div><b>Get in touch</b><p><a href="mailto:doodle_daze@outlook.com">doodle_daze@outlook.com</a></p><p><a href="https://www.facebook.com/share/19Me5Xozkd/" target="_blank" rel="noopener">Find us on Facebook</a></p><p><a href="https://www.doodle-daze.co.uk">www.doodle-daze.co.uk</a></p></div></div></footer>
+<footer class="footer" id="contact"><div class="footer-inner"><div><div style="font:2rem Georgia,serif">Doodle Daze</div><p>Make your world your own.</p><p>Personalised gifts and creative finds.</p><p><a href="#delivery">Delivery information</a> · <a href="#about">About us</a> · <a href="#faq">FAQs</a></p></div><div><b>Get in touch</b><p><a href="mailto:doodle_daze@outlook.com">doodle_daze@outlook.com</a></p><p><a href="https://www.facebook.com/share/19Me5Xozkd/" target="_blank" rel="noopener">Find us on Facebook</a></p><p><a href="https://www.doodle-daze.co.uk">www.doodle-daze.co.uk</a></p></div></div></footer>
 <div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal-card"><div class="modal-head"><div class="cart-heading"><h2 id="cartTitle">Your basket</h2><p id="cartItemSummary" aria-live="polite">0 items</p></div><button type="button" class="close" onclick="closeCart()" aria-label="Close basket">×</button></div><div class="cart-scroll"><div id="cartItems"><p>Loading your basket…</p></div><fieldset id="cartDelivery" hidden><legend>Delivery options</legend><label class="delivery-radio"><input type="radio" id="localDeliveryRadio" name="cartDeliveryMethod" value="local"><span><strong>Local delivery · £1.00</strong><small>Within 5 miles of Hythe, near Southampton</small></span></label><div id="localDeliveryConfirmBox" hidden><label class="local-confirm"><input type="checkbox" id="localConfirm"><span>I believe my delivery address is within 5 miles of Hythe. Eligibility will be confirmed before ordering.</span></label></div><label class="delivery-radio"><input type="radio" id="ukPostageRadio" name="cartDeliveryMethod" value="post"><span><strong>UK postal delivery</strong><small>Price based on parcel size and packed weight</small></span></label><p class="delivery-cart-note" id="basketDispatch"></p><p class="delivery-cart-note"><a id="cartDeliveryLink" href="#delivery">View delivery information</a></p></fieldset></div><div class="cart-bottom"><div id="cartTotal" class="cart-total" hidden></div><div id="deliverySummary" class="delivery-summary" hidden><div><span>Delivery</span><strong id="deliveryCharge">Choose delivery</strong></div><div class="delivery-final"><span>Estimated total</span><strong id="deliveryTotal">Not yet confirmed</strong></div><p class="delivery-cart-note" id="deliveryQuoteNote" aria-live="polite"></p></div><p id="cartActionStatus" role="status"></p><p id="cartStorageStatus" role="status">Checking basket saving…</p><div id="cartCheckout" hidden><button class="btn" type="button" disabled>Checkout coming soon</button><p class="smallprint">Checkout and payment are not available yet. No order or payment is placed.</p></div><button type="button" class="continue-btn" onclick="closeCart()">Continue shopping</button></div></div></div>
 <script>
 const $=id=>document.getElementById(id);
@@ -2392,7 +2446,7 @@ updatePreview();
  const groups=[...document.querySelectorAll('[data-collection]')];
  const catalogue=new Map(groups.map(g=>[g.id,g]));
  const search=byId('productSearch'), filter=byId('collectionFilter');
- const pages={home:byId('homePage'),shop:byId('shop'),studio:byId('studio'),delivery:byId('delivery'),about:byId('about')};
+ const pages={home:byId('homePage'),shop:byId('shop'),studio:byId('studio'),delivery:byId('delivery'),about:byId('about'),faq:byId('faq')};
  let active='home', lastShop='shop', pendingSearch=null;
  const baseTitle='Doodle Daze | Make your world your own';
  const nameOf=key=>catalogue.get(key)?.querySelector('h2').textContent || 'Shop';
@@ -2454,7 +2508,7 @@ updatePreview();
    const selected=a.getAttribute('href')==='#'+(shopRoute?'shop':route);
    if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
   });
-  document.title=shopRoute?nameOf(route)+' | Doodle Daze':route==='studio'?'Personalise | Doodle Daze':route==='about'?'About | Doodle Daze':route==='delivery'?'Delivery | Doodle Daze':baseTitle;
+  document.title=shopRoute?nameOf(route)+' | Doodle Daze':route==='studio'?'Personalise | Doodle Daze':route==='about'?'About | Doodle Daze':route==='delivery'?'Delivery | Doodle Daze':route==='faq'?'FAQs | Doodle Daze':baseTitle;
   if(route==='studio'&&typeof render==='function')render();
   else if(typeof dogFrame!=='undefined'&&dogFrame!==null){cancelAnimationFrame(dogFrame);dogFrame=null;}
   if(scroll){if(route==='contact')byId('contact').scrollIntoView();else window.scrollTo(0,0);}
