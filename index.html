@@ -153,6 +153,45 @@ a.btn{text-decoration:none;display:inline-block}
 #cartEditBanner p{margin:4px 0 0;font-size:.85rem;color:var(--muted)}
 @media(max-width:550px){#cartModal .modal-card{border-radius:0}#cartModal .modal-head{padding:16px}#cartItems{padding:0 15px}.cart-bottom{padding:15px 16px max(16px,env(safe-area-inset-bottom))}#cartModal .cart-row{grid-template-columns:94px minmax(0,1fr);gap:10px}.cart-row-title{font-size:1.12rem}.cart-quantity button{width:34px;height:38px}.cart-row-actions .mini{padding:8px 9px}#cartEditBanner{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){#cartModal,#cartModal .modal-card{transition:none}}
+/* Delivery information and basket delivery options */
+.delivery-page{max-width:1120px;padding-top:28px}
+.delivery-page .section-head h1{font:500 clamp(2.4rem,5vw,3.8rem)/1.1 Georgia,serif;color:var(--forest);margin:4px 0 12px}
+.delivery-options-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.delivery-info-card{background:#FFFCF5;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.delivery-info-card h2{font:500 1.7rem Georgia,serif;color:var(--forest);margin:0 0 9px}
+.delivery-info-card .delivery-price{font:500 2.1rem Georgia,serif;color:var(--forest);margin:8px 0 5px}
+.delivery-info-card p{margin:8px 0;color:var(--muted)}
+.delivery-info-card ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}
+.delivery-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:14px;background:#E9EBD9;color:var(--forest);margin-bottom:16px}
+.delivery-icon svg{width:29px;height:29px}
+.dispatch-panel{margin-top:25px;padding:24px 26px;border:1px solid #D4D7B9;background:#E9EBD9;border-radius:20px}
+.dispatch-panel h2{font:500 1.65rem Georgia,serif;margin:0 0 15px;color:var(--forest)}
+.dispatch-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.dispatch-grid>div{border-left:3px solid #9BA579;padding-left:14px}
+.dispatch-grid strong{color:var(--forest);font-size:1.16rem;display:block}
+.dispatch-panel p{color:var(--muted);margin:14px 0 0}
+.delivery-help{margin:25px 0;text-align:center}
+.delivery-help a{color:var(--forest);text-underline-offset:3px}
+.cart-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
+#cartItems{overflow:visible;flex:none;min-height:auto}
+#cartDelivery{margin:12px 22px 22px;padding:16px;border:1px solid var(--line);background:#F7F5E8;border-radius:14px}
+#cartDelivery legend{font:600 1.25rem Georgia,serif;color:var(--forest);padding:0 5px}
+.delivery-radio{display:flex;gap:9px;align-items:flex-start;padding:11px 10px;border:1px solid #D4D7B9;border-radius:10px;background:#FFFCF5;margin:5px 0 9px;cursor:pointer}
+.delivery-radio input,#localConfirm{accent-color:var(--forest);width:18px;height:18px;flex:none;margin:2px 0 0}
+.delivery-radio:has(input:checked){border-color:#526348;box-shadow:0 0 0 1px #526348}
+.delivery-radio span{display:block}
+.delivery-radio strong{display:block;font-size:.88rem;color:var(--forest)}
+.delivery-radio small{display:block;font-size:.78rem;color:var(--muted);line-height:1.45;margin-top:2px}
+.local-confirm{display:flex;gap:9px;align-items:flex-start;background:#E9EBD9;padding:10px 11px;border-radius:10px;font-size:.8rem;line-height:1.45;margin:9px 0}
+.delivery-cart-note{font-size:.78rem;color:var(--muted);margin:10px 0 0;line-height:1.45}
+.delivery-cart-note a{color:var(--forest);text-underline-offset:3px}
+.cart-bottom .delivery-summary{display:grid;gap:7px;margin:0 0 12px;color:var(--forest)}
+.delivery-summary>div{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:.86rem}
+.delivery-summary .delivery-final{border-top:1px solid var(--line);margin-top:3px;padding-top:9px;font-size:1.05rem;font-weight:750}
+.cart-bottom .cart-total{padding-bottom:8px}
+.cart-bottom .delivery-summary[hidden]{display:none}
+@media(max-width:760px){.delivery-options-grid,.dispatch-grid{grid-template-columns:1fr}.delivery-info-card{padding:21px}.dispatch-panel{padding:20px}.navlinks{flex-wrap:wrap;justify-content:flex-start;column-gap:16px;row-gap:2px}}
+@media(max-width:550px){#cartDelivery{margin:8px 15px 18px;padding:12px}.cart-bottom{max-height:45vh;overflow:auto}.cart-bottom #cartActionStatus,.cart-bottom #cartStorageStatus{margin:5px 0}}
 </style>
 <!-- Embedded fonts are distributed under the SIL Open Font License.
 Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
@@ -1300,7 +1339,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="topbar">Thoughtful gifts • Personal touches • Made just for you</div>
 <header class="header"><nav class="nav">
 <a class="brand" href="#home" aria-label="Doodle Daze home"><img src="doodle-daze-logo.png" alt="Doodle Daze logo" onerror="this.style.display='none'"><span><strong>Doodle Daze</strong><small>Make your world your own</small></span></a>
-<div class="navlinks"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#studio">Personalise</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<div class="navlinks"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#studio">Personalise</a><a href="#delivery">Delivery</a><a href="#about">About</a><a href="#contact">Contact</a></div>
 <button class="cartbtn" type="button" onclick="openCart()" aria-haspopup="dialog" aria-controls="cartModal">Basket <span class="cart-count" id="cartCount">0</span></button>
 </nav></header>
 <main id="mainContent"><div id="homePage">
@@ -1359,10 +1398,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div>
 <div class="steps"><div class="step"><b>1. Choose your item</b><span>Browse the products and select the one you'd love to personalise.</span></div><div class="step"><b>2. Make it yours</b><span>Add wording, upload a picture or design, and share your instructions.</span></div><div class="step"><b>3. Review and order</b><span>Check your preview and add available products to your basket. Checkout is coming soon.</span></div></div>
 </section>
-<section class="section" id="about" hidden><div class="section-head"><div class="eyebrow">A little about us</div><h2>Made with a personal touch</h2><p>Doodle Daze brings together items made by us and carefully selected products we personalise for you. More about our story coming soon.</p></div></section>
+<section class="section delivery-page" id="delivery" hidden><div class="shop-breadcrumb"><a href="#home">Home</a> / Delivery</div><div class="section-head"><h1>Delivery &amp; dispatch</h1><p>Local delivery from Hythe, near Southampton, and postal delivery within the UK.</p></div><div class="delivery-options-grid"><article class="delivery-info-card"><div class="delivery-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h12v10H3zM15 10h4l3 4v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><h2>Local delivery</h2><strong class="delivery-price">£1.00 <span class="smallprint">per order</span></strong><p>For customers within 5 miles of Hythe, near Southampton.</p><p>Choose local delivery in your basket if you believe your address is within the area. We will confirm eligibility when orders open.</p></article><article class="delivery-info-card"><div class="delivery-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10M7.5 5 16 9"/></svg></div><h2>UK postal delivery</h2><strong class="delivery-price">By parcel size &amp; weight</strong><p>Postage is offered within the United Kingdom only.</p><p>Postage prices will be confirmed once parcel sizes, packed weights and delivery rates are finalised. No international delivery is planned.</p></article></div><div class="dispatch-panel"><h2>Estimated dispatch times</h2><div class="dispatch-grid"><div><strong>1–3 working days</strong><span>Ready-made products</span></div><div><strong>3–7 working days</strong><span>Personalised products</span></div></div><p>These are estimates for preparing orders, not guaranteed arrival dates. Delivery time is additional. If you have a date in mind, please get in touch.</p></div><div class="delivery-help"><p>Have a question about delivery? <a href="mailto:doodle_daze@outlook.com">Contact Doodle Daze</a>.</p><a class="btn" href="#shop">Continue shopping</a></div></section><section class="section" id="about" hidden><div class="section-head"><div class="eyebrow">A little about us</div><h2>Made with a personal touch</h2><p>Doodle Daze brings together items made by us and carefully selected products we personalise for you. More about our story coming soon.</p></div></section>
 </main>
-<footer class="footer" id="contact"><div class="footer-inner"><div><div style="font:2rem Georgia,serif">Doodle Daze</div><p>Make your world your own.</p><p>Personalised gifts and creative finds.</p></div><div><b>Get in touch</b><p><a href="mailto:doodle_daze@outlook.com">doodle_daze@outlook.com</a></p><p><a href="https://www.facebook.com/share/19Me5Xozkd/" target="_blank" rel="noopener">Find us on Facebook</a></p><p><a href="https://www.doodle-daze.co.uk">www.doodle-daze.co.uk</a></p></div></div></footer>
-<div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal-card"><div class="modal-head"><div class="cart-heading"><h2 id="cartTitle">Your basket</h2><p id="cartItemSummary" aria-live="polite">0 items</p></div><button type="button" class="close" onclick="closeCart()" aria-label="Close basket">×</button></div><div id="cartItems"><p>Loading your basket…</p></div><div class="cart-bottom"><div id="cartTotal" class="cart-total" hidden></div><p id="cartActionStatus" role="status"></p><p id="cartStorageStatus" role="status">Checking basket saving…</p><div id="cartCheckout" hidden><button class="btn" type="button" disabled>Checkout coming soon</button><p class="smallprint">Delivery and payment are not available yet. No order or payment is placed.</p></div><button type="button" class="continue-btn" onclick="closeCart()">Continue shopping</button></div></div></div>
+<footer class="footer" id="contact"><div class="footer-inner"><div><div style="font:2rem Georgia,serif">Doodle Daze</div><p>Make your world your own.</p><p>Personalised gifts and creative finds.</p><p><a href="#delivery">Delivery information</a></p></div><div><b>Get in touch</b><p><a href="mailto:doodle_daze@outlook.com">doodle_daze@outlook.com</a></p><p><a href="https://www.facebook.com/share/19Me5Xozkd/" target="_blank" rel="noopener">Find us on Facebook</a></p><p><a href="https://www.doodle-daze.co.uk">www.doodle-daze.co.uk</a></p></div></div></footer>
+<div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal-card"><div class="modal-head"><div class="cart-heading"><h2 id="cartTitle">Your basket</h2><p id="cartItemSummary" aria-live="polite">0 items</p></div><button type="button" class="close" onclick="closeCart()" aria-label="Close basket">×</button></div><div class="cart-scroll"><div id="cartItems"><p>Loading your basket…</p></div><fieldset id="cartDelivery" hidden><legend>Delivery options</legend><label class="delivery-radio"><input type="radio" id="localDeliveryRadio" name="cartDeliveryMethod" value="local"><span><strong>Local delivery · £1.00</strong><small>Within 5 miles of Hythe, near Southampton</small></span></label><div id="localDeliveryConfirmBox" hidden><label class="local-confirm"><input type="checkbox" id="localConfirm"><span>I believe my delivery address is within 5 miles of Hythe. Eligibility will be confirmed before ordering.</span></label></div><label class="delivery-radio"><input type="radio" id="ukPostageRadio" name="cartDeliveryMethod" value="post"><span><strong>UK postal delivery</strong><small>Price based on parcel size and packed weight</small></span></label><p class="delivery-cart-note" id="basketDispatch"></p><p class="delivery-cart-note"><a id="cartDeliveryLink" href="#delivery">View delivery information</a></p></fieldset></div><div class="cart-bottom"><div id="cartTotal" class="cart-total" hidden></div><div id="deliverySummary" class="delivery-summary" hidden><div><span>Delivery</span><strong id="deliveryCharge">Choose delivery</strong></div><div class="delivery-final"><span>Estimated total</span><strong id="deliveryTotal">Not yet confirmed</strong></div><p class="delivery-cart-note" id="deliveryQuoteNote" aria-live="polite"></p></div><p id="cartActionStatus" role="status"></p><p id="cartStorageStatus" role="status">Checking basket saving…</p><div id="cartCheckout" hidden><button class="btn" type="button" disabled>Checkout coming soon</button><p class="smallprint">Checkout and payment are not available yet. No order or payment is placed.</p></div><button type="button" class="continue-btn" onclick="closeCart()">Continue shopping</button></div></div></div>
 <script>
 const $=id=>document.getElementById(id);
 const mug=$('mugCanvas'), design=document.createElement('canvas');
@@ -2104,6 +2143,7 @@ function renderCart(){
  $('cartCount').textContent=count;$('cartItemSummary').textContent=count+' '+(count===1?'item':'items');
  $('cartTotal').hidden=!cart.length;$('cartTotal').replaceChildren(make('span','Subtotal'),make('span',money(total)));
  $('cartCheckout').hidden=!cart.length;
+ if(typeof renderDelivery==='function'&&typeof deliveryMethod!=='undefined')renderDelivery();
 }
 function getStudioSnapshot(){
  captureDraft();
@@ -2194,6 +2234,37 @@ document.addEventListener('keydown',e=>{
  else if(!e.shiftKey&&document.activeElement===nodes.at(-1)){e.preventDefault();nodes[0].focus();}
 });
 $('cancelCartEdit').onclick=()=>cancelCartEdit(true);
+// No live address or carrier service is connected. Only the confirmed flat
+// local delivery fee is calculated; eligibility and postage remain provisional.
+let deliveryMethod='', localConfirmed=false;
+const localDeliveryPence=100;
+function deliveryQuote(subtotal,method,confirmed){
+ if(method==='local'&&confirmed)return {fee:localDeliveryPence,total:subtotal+localDeliveryPence,feeText:money(localDeliveryPence),totalText:money(subtotal+localDeliveryPence),note:'Estimated total. Local eligibility must be confirmed before ordering.'};
+ if(method==='local')return {fee:null,total:null,feeText:'Eligibility to confirm',totalText:'Not yet confirmed',note:'Please confirm you are within the local area to see the £1 estimate.'};
+ if(method==='post')return {fee:null,total:null,feeText:'To be confirmed',totalText:'Not yet confirmed',note:'UK postage will depend on the packed parcel size and weight.'};
+ return {fee:null,total:null,feeText:'Choose delivery',totalText:'Not yet confirmed',note:'Choose local delivery or UK postage.'};
+}
+function renderDelivery(){
+ const count=cart.reduce((n,x)=>n+x.qty,0), subtotal=cart.reduce((n,x)=>n+x.qty*x.price,0);
+ $('cartDelivery').hidden=!count;$('deliverySummary').hidden=!count;
+ $('localDeliveryRadio').checked=deliveryMethod==='local';$('ukPostageRadio').checked=deliveryMethod==='post';
+ $('localDeliveryConfirmBox').hidden=deliveryMethod!=='local';$('localConfirm').checked=localConfirmed;
+ const quote=deliveryQuote(subtotal,deliveryMethod,localConfirmed);
+ $('deliveryCharge').textContent=quote.feeText;$('deliveryTotal').textContent=quote.totalText;$('deliveryQuoteNote').textContent=quote.note;
+ // All currently priced products are personalised mugs; if ready-made products
+ // are priced later, update this message based on the products in the basket.
+ $('basketDispatch').textContent='Personalised items: estimated dispatch in 3–7 working days, plus delivery time.';
+}
+function selectDelivery(method){
+ deliveryMethod=method;localConfirmed=false;
+ renderDelivery();
+}
+$('localDeliveryRadio').onchange=()=>selectDelivery('local');
+$('ukPostageRadio').onchange=()=>selectDelivery('post');
+$('localConfirm').onchange=()=>{localConfirmed=$('localConfirm').checked;renderDelivery();};
+$('cartDeliveryLink').onclick=e=>{e.preventDefault();closeCart(false);location.hash='delivery';};
+renderDelivery();
+
 basketReadyPromise=initialiseBasket();
 
 $('itemName').onchange=()=>selectProduct($('itemName').value);$('handleChoice').onchange=updateProduct;$('mugQty').oninput=updateProduct;
@@ -2274,7 +2345,7 @@ updatePreview();
  const groups=[...document.querySelectorAll('[data-collection]')];
  const catalogue=new Map(groups.map(g=>[g.id,g]));
  const search=byId('productSearch'), filter=byId('collectionFilter');
- const pages={home:byId('homePage'),shop:byId('shop'),studio:byId('studio'),about:byId('about')};
+ const pages={home:byId('homePage'),shop:byId('shop'),studio:byId('studio'),delivery:byId('delivery'),about:byId('about')};
  let active='home', lastShop='shop', pendingSearch=null;
  const baseTitle='Doodle Daze | Make your world your own';
  const nameOf=key=>catalogue.get(key)?.querySelector('h2').textContent || 'Shop';
@@ -2336,7 +2407,7 @@ updatePreview();
    const selected=a.getAttribute('href')==='#'+(shopRoute?'shop':route);
    if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
   });
-  document.title=shopRoute?nameOf(route)+' | Doodle Daze':route==='studio'?'Personalise | Doodle Daze':route==='about'?'About | Doodle Daze':baseTitle;
+  document.title=shopRoute?nameOf(route)+' | Doodle Daze':route==='studio'?'Personalise | Doodle Daze':route==='about'?'About | Doodle Daze':route==='delivery'?'Delivery | Doodle Daze':baseTitle;
   if(route==='studio'&&typeof render==='function')render();
   else if(typeof dogFrame!=='undefined'&&dogFrame!==null){cancelAnimationFrame(dogFrame);dogFrame=null;}
   if(scroll){if(route==='contact')byId('contact').scrollIntoView();else window.scrollTo(0,0);}
